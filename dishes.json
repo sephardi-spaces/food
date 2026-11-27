@@ -1,177 +1,1725 @@
 {
   "regions": [
-    { "id": "east", "name": "Ottoman East and the Balkans", "blurb": "Istanbul, Izmir, Edirne, Rhodes, Salonica, Sarajevo" },
-    { "id": "west", "name": "Spanish and Portuguese", "blurb": "Amsterdam, London, Curaçao, New York" },
-    { "id": "maghreb", "name": "Morocco", "blurb": "Fez, Meknes, Tétouan, Tangier, Casablanca" }
+    {
+      "id": "east",
+      "name": "Ottoman East and the Balkans",
+      "blurb": "Istanbul, Izmir, Edirne, Rhodes, Salonica, Sarajevo",
+      "name_es": "Oriente otomano y los Balcanes",
+      "name_lad": "Oriente otomano i los Balkanes"
+    },
+    {
+      "id": "west",
+      "name": "Spanish and Portuguese",
+      "blurb": "Amsterdam, London, Curaçao, New York",
+      "name_es": "Españoles y portugueses",
+      "blurb_es": "Ámsterdam, Londres, Curazao, Nueva York",
+      "name_lad": "Espanyoles i portugezes",
+      "blurb_lad": "Amsterdam, Londra, Kurasao, Nueva York"
+    },
+    {
+      "id": "maghreb",
+      "name": "Morocco",
+      "blurb": "Fez, Meknes, Tétouan, Tangier, Casablanca",
+      "name_es": "Marruecos",
+      "blurb_es": "Fez, Mequinez, Tetuán, Tánger, Casablanca",
+      "name_lad": "Maroko",
+      "blurb_lad": "Fez, Meknes, Tetuan, Tanjer, Kazablanka"
+    }
   ],
   "dishes": [
     {
-      "id": "almodrote", "name": "Almodrote de berendjena", "en": "Eggplant and cheese bake", "region": "east",
-      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Serves 6", "music": "istanbul",
+      "id": "almodrote",
+      "name": "Almodrote de berendjena",
+      "en": "Eggplant and cheese bake",
+      "region": "east",
+      "places": [
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Serves 6",
+      "music": "istanbul",
       "story": "In old Spanish, an almodrote was a sauce of oil, garlic and cheese. The Sephardim kept the word and gave it to their favourite way of baking eggplant. Eggplant was so central to Ottoman Sephardi kitchens that a whole song, \"Los guisados de la berenjena,\" lists the ways to cook it.",
-      "ingredients": ["3 large eggplants, about 3 lb (1.4 kg)", "1 cup (120 g) grated kashkaval or Gruyère", "1 cup (150 g) crumbled feta", "3 eggs", "1 slice white bread, soaked in water and squeezed dry", "3 tbsp olive oil", "Salt"],
-      "steps": ["Roast the eggplants whole at 450°F (230°C) for about 40 minutes, or char them over a gas flame, until they collapse.", "When they are cool enough to handle, peel them and let the flesh drain in a colander for 15 minutes. Mash it with a fork.", "Mix in the eggs, the bread, most of both cheeses and 2 tablespoons of the oil. Salt lightly, since the cheese is salty.", "Spread in an oiled baking dish, scatter the rest of the cheese on top and drizzle with the remaining oil.", "Bake at 375°F (190°C) for 40 to 45 minutes, until set and golden. Serve warm or at room temperature."],
-      "photo": null
+      "ingredients": [
+        "3 large eggplants, about 3 lb (1.4 kg)",
+        "1 cup (120 g) grated kashkaval or Gruyère",
+        "1 cup (150 g) crumbled feta",
+        "3 eggs",
+        "1 slice white bread, soaked in water and squeezed dry",
+        "3 tbsp olive oil",
+        "Salt"
+      ],
+      "steps": [
+        "Roast the eggplants whole at 450°F (230°C) for about 40 minutes, or char them over a gas flame, until they collapse.",
+        "When they are cool enough to handle, peel them and let the flesh drain in a colander for 15 minutes. Mash it with a fork.",
+        "Mix in the eggs, the bread, most of both cheeses and 2 tablespoons of the oil. Salt lightly, since the cheese is salty.",
+        "Spread in an oiled baking dish, scatter the rest of the cheese on top and drizzle with the remaining oil.",
+        "Bake at 375°F (190°C) for 40 to 45 minutes, until set and golden. Serve warm or at room temperature."
+      ],
+      "photo": null,
+      "en_es": "Gratinado de berenjena y queso",
+      "serves_es": "Para 6",
+      "story_es": "En el castellano antiguo, un almodrote era una salsa de aceite, ajo y queso. Los sefardíes conservaron la palabra y se la dieron a su manera favorita de hornear la berenjena. La berenjena era tan importante en las cocinas sefardíes otomanas que toda una canción, «Los guisados de la berenjena», enumera las maneras de cocinarla.",
+      "ingredients_es": [
+        "3 berenjenas grandes, unos 1,4 kg",
+        "1 taza (120 g) de kashkaval o gruyer rallado",
+        "1 taza (150 g) de queso feta desmenuzado",
+        "3 huevos",
+        "1 rebanada de pan blanco, remojada en agua y bien escurrida",
+        "3 cucharadas de aceite de oliva",
+        "Sal"
+      ],
+      "steps_es": [
+        "Asa las berenjenas enteras a 230 °C unos 40 minutos, o quémalas sobre la llama del gas, hasta que se ablanden por completo.",
+        "Cuando se puedan tocar, pélalas y deja escurrir la pulpa en un colador 15 minutos. Aplástala con un tenedor.",
+        "Mezcla los huevos, el pan, casi todo el queso y 2 cucharadas del aceite. Sala con cuidado, porque el queso ya es salado.",
+        "Extiende la mezcla en una fuente aceitada, reparte el resto del queso por encima y rocía con el aceite que queda.",
+        "Hornea a 190 °C de 40 a 45 minutos, hasta que cuaje y se dore. Sírvelo caliente o a temperatura ambiente."
+      ],
+      "en_lad": "Berendjena kon kezo al orno",
+      "serves_lad": "Para 6",
+      "story_lad": "En el kasteyano antiguo, un almodrote era una salsa de azeite, ajo i kezo. Los sefaradis guadraron la palavra i se la dieron a su manera mas kerida de azer la berendjena al orno. La berendjena era tan emportante en las kuzinas sefaradis otomanas ke una kantika entera, «Los guisados de la berenjena», kuenta las maneras de gizarla.",
+      "ingredients_lad": [
+        "3 berendjenas grandes, unos 1,4 kg",
+        "1 taza (120 g) de kashkaval o gruyer raspado",
+        "1 taza (150 g) de kezo blanko (feta) desmenuzado",
+        "3 guevos",
+        "1 tajada de pan blanko, mojada en agua i bien esprimida",
+        "3 kucharas de azeite de oliva",
+        "Sal"
+      ],
+      "steps_lad": [
+        "Asa las berendjenas enteras a 230 °C unos 40 minutos, o kemalas enriva del fuego del gaz, asta ke se amoleskan del todo.",
+        "Kuando se pueden tokar, mondalas i desha eskurrir la karne en un kolador 15 minutos. Apretala kon un pirón.",
+        "Mesklale los guevos, el pan, kaje todo el kezo i 2 kucharas del azeite. Echa poka sal, ke el kezo ya es salado.",
+        "Pasa la meskla a una tepsi untada kon azeite, echa el resto del kezo enriva i rosialo kon el azeite ke keda.",
+        "Metelo al orno a 190 °C de 40 a 45 minutos, asta ke se kuaje i se dore. Sirvelo kayente o friyo."
+      ]
     },
     {
-      "id": "fijones", "name": "Fijones kon karne", "en": "White beans with meat", "region": "east",
-      "places": [["Salonica", 5], ["Istanbul", 18], ["Sarajevo", 106]], "serves": "Serves 6",
+      "id": "fijones",
+      "name": "Fijones kon karne",
+      "en": "White beans with meat",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Sarajevo",
+          106
+        ]
+      ],
+      "serves": "Serves 6",
       "story": "Beans stewed with a little meat and tomato, served over plain rice, were everyday food in Ottoman Sephardi homes, rich and poor alike. Left without the meat, the same pot becomes a dish for a dairy meal.",
-      "ingredients": ["1 lb (450 g) dried white beans, soaked overnight", "1 lb (450 g) beef chuck, cut in chunks (optional)", "1 large onion, chopped", "3 tbsp olive oil", "2 tbsp tomato paste", "1 tsp sweet paprika", "Salt and pepper", "Cooked white rice, to serve"],
-      "steps": ["Brown the meat in the oil in a heavy pot. Add the onion and cook until soft.", "Stir in the tomato paste and paprika and cook for a minute.", "Add the drained beans and enough water to cover them by 2 inches (5 cm).", "Simmer, covered, for 1½ to 2 hours, until the beans are creamy. Add salt only at the end.", "Serve over white rice."],
-      "photo": { "file": "img/fijones.jpg", "caption": "Kuru fasulye, the Turkish version of the same dish", "credit": "Miansari66", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Kuru_Fasulye..JPG" }
+      "ingredients": [
+        "1 lb (450 g) dried white beans, soaked overnight",
+        "1 lb (450 g) beef chuck, cut in chunks (optional)",
+        "1 large onion, chopped",
+        "3 tbsp olive oil",
+        "2 tbsp tomato paste",
+        "1 tsp sweet paprika",
+        "Salt and pepper",
+        "Cooked white rice, to serve"
+      ],
+      "steps": [
+        "Brown the meat in the oil in a heavy pot. Add the onion and cook until soft.",
+        "Stir in the tomato paste and paprika and cook for a minute.",
+        "Add the drained beans and enough water to cover them by 2 inches (5 cm).",
+        "Simmer, covered, for 1½ to 2 hours, until the beans are creamy. Add salt only at the end.",
+        "Serve over white rice."
+      ],
+      "photo": {
+        "file": "img/fijones.jpg",
+        "caption": "Kuru fasulye, the Turkish version of the same dish",
+        "credit": "Miansari66",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kuru_Fasulye..JPG",
+        "caption_es": "Kuru fasulye, la versión turca del mismo plato",
+        "caption_lad": "Kuru fasulye, la version turka de la mizma komida"
+      },
+      "en_es": "Alubias blancas con carne",
+      "serves_es": "Para 6",
+      "story_es": "Las alubias guisadas con un poco de carne y tomate, servidas sobre arroz blanco, eran la comida de todos los días en las casas sefardíes otomanas, ricas y pobres. Sin la carne, la misma olla sirve para una comida láctea.",
+      "ingredients_es": [
+        "450 g de alubias blancas secas, en remojo desde la noche anterior",
+        "450 g de carne de ternera para guisar, en trozos (opcional)",
+        "1 cebolla grande picada",
+        "3 cucharadas de aceite de oliva",
+        "2 cucharadas de concentrado de tomate",
+        "1 cucharadita de pimentón dulce",
+        "Sal y pimienta",
+        "Arroz blanco cocido, para servir"
+      ],
+      "steps_es": [
+        "Dora la carne en el aceite en una olla pesada. Añade la cebolla y cocínala hasta que se ablande.",
+        "Incorpora el concentrado de tomate y el pimentón y cocina un minuto.",
+        "Agrega las alubias escurridas y agua hasta cubrirlas por 5 cm.",
+        "Cuece tapado de 1½ a 2 horas, hasta que las alubias estén cremosas. Sala solo al final.",
+        "Sirve sobre arroz blanco."
+      ],
+      "en_lad": "Fijones blankos kon karne",
+      "serves_lad": "Para 6",
+      "story_lad": "Los fijones gizados kon un poko de karne i tomat, servidos enriva de arroz blanko, eran la komida de kada dia en las kazas sefaradis otomanas, de rikos i de proves. Sin la karne, la mizma tendjere sirve para una komida de leche.",
+      "ingredients_lad": [
+        "450 g de fijones blankos sekos, en remojo dezde la noche",
+        "450 g de karne de vaka, en pedasos (si keres)",
+        "1 sevoya grande, kortada menudo",
+        "3 kucharas de azeite de oliva",
+        "2 kucharas de salsa de tomat",
+        "1 kucharika de pimienta kolorada dulse",
+        "Sal i pimienta",
+        "Arroz blanko, para servir"
+      ],
+      "steps_lad": [
+        "Dora la karne en el azeite en una tendjere godra. Echa la sevoya i dexala azer asta ke se amoleske.",
+        "Echa la salsa de tomat i la pimienta kolorada i menea un minuto.",
+        "Echa los fijones eskurridos i agua ke los kovije de 5 cm.",
+        "Dexalos kozer tapados de 1½ a 2 oras, asta ke esten kremozos. Echa la sal al kavo.",
+        "Sirvelos enriva de arroz blanko."
+      ]
     },
     {
-      "id": "keftikas", "name": "Keftikas de prasa", "en": "Leek patties", "region": "east",
-      "places": [["Istanbul", 18], ["Rhodes", 118], ["Salonica", 5]], "serves": "Makes about 16", "music": "amsterdam",
+      "id": "keftikas",
+      "name": "Keftikas de prasa",
+      "en": "Leek patties",
+      "region": "east",
+      "places": [
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Rhodes",
+          118
+        ],
+        [
+          "Salonica",
+          5
+        ]
+      ],
+      "serves": "Makes about 16",
+      "music": "amsterdam",
       "story": "At the Rosh Hashanah table, Sephardim say a short blessing over a series of foods before the meal. The leek is one of them: its Hebrew name, karti, sounds like the word for \"may they be cut off,\" said of the year's enemies. These patties are the most loved way to serve it.",
-      "ingredients": ["2 lb (900 g) leeks", "1 medium potato, boiled and mashed", "2 eggs", "½ cup (60 g) breadcrumbs or matzah meal", "Salt and pepper", "Oil for frying", "Lemon wedges"],
-      "steps": ["Trim the leeks, slice them, and wash them well to remove grit.", "Boil for about 20 minutes, until very soft. Drain, cool, and squeeze out as much water as you can. Chop finely.", "Mix with the potato, eggs, crumbs, salt and pepper.", "Shape into small flat patties and fry in ½ inch (1 cm) of hot oil, about 3 minutes a side, until golden.", "Drain on paper and serve with lemon."],
-      "photo": { "file": "img/keftikas.jpg", "caption": "Keftikas de prasa", "credit": "assayas (Hebrew Wikipedia)", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Fritas_de_prasa_ready_a.jpg" }
+      "ingredients": [
+        "2 lb (900 g) leeks",
+        "1 medium potato, boiled and mashed",
+        "2 eggs",
+        "½ cup (60 g) breadcrumbs or matzah meal",
+        "Salt and pepper",
+        "Oil for frying",
+        "Lemon wedges"
+      ],
+      "steps": [
+        "Trim the leeks, slice them, and wash them well to remove grit.",
+        "Boil for about 20 minutes, until very soft. Drain, cool, and squeeze out as much water as you can. Chop finely.",
+        "Mix with the potato, eggs, crumbs, salt and pepper.",
+        "Shape into small flat patties and fry in ½ inch (1 cm) of hot oil, about 3 minutes a side, until golden.",
+        "Drain on paper and serve with lemon."
+      ],
+      "photo": {
+        "file": "img/keftikas.jpg",
+        "caption": "Keftikas de prasa",
+        "credit": "assayas (Hebrew Wikipedia)",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fritas_de_prasa_ready_a.jpg",
+        "caption_es": "Keftikas de prasa",
+        "caption_lad": "Keftikas de prasa"
+      },
+      "en_es": "Albóndigas de puerro",
+      "serves_es": "Unas 16 piezas",
+      "story_es": "En la mesa de Rosh Hashaná, los sefardíes dicen una breve bendición sobre una serie de alimentos antes de la cena. El puerro es uno de ellos: su nombre hebreo, karti, suena como la palabra para «que sean cortados», dicha de los enemigos del año. Estas albóndigas son la manera más querida de servirlo.",
+      "ingredients_es": [
+        "900 g de puerros",
+        "1 patata mediana, cocida y aplastada",
+        "2 huevos",
+        "½ taza (60 g) de pan rallado o harina de matzá",
+        "Sal y pimienta",
+        "Aceite para freír",
+        "Gajos de limón"
+      ],
+      "steps_es": [
+        "Limpia los puerros, córtalos en rodajas y lávalos bien para quitar la tierra.",
+        "Hiérvelos unos 20 minutos, hasta que estén muy blandos. Escúrrelos, déjalos enfriar y exprímelos con fuerza para sacar el agua. Pícalos fino.",
+        "Mézclalos con la patata, los huevos, el pan rallado, la sal y la pimienta.",
+        "Forma tortitas pequeñas y fríelas en 1 cm de aceite caliente, unos 3 minutos por lado, hasta que se doren.",
+        "Escúrrelas sobre papel y sírvelas con limón."
+      ],
+      "en_lad": "Keftikas de prasa",
+      "serves_lad": "Unas 16",
+      "story_lad": "En la meza de Rosh Ashana, los sefaradis dizen una berahá kurta enriva de unas kuantas komidas antes de la sena. La prasa es una de eyas: su nombre en ebreo, karti, suena komo la palavra «ke sean kortados», dicho de los enemigos del anyo. Estas keftikas son la manera mas kerida de servirla.",
+      "ingredients_lad": [
+        "900 g de prasa",
+        "1 patata medianita, kocha i apretada",
+        "2 guevos",
+        "½ taza (60 g) de pan raspado o arina de matsá",
+        "Sal i pimienta",
+        "Azeite para frir",
+        "Pedasos de limon"
+      ],
+      "steps_lad": [
+        "Alimpia la prasa, kortala en rodajas i lavala bien para kitarle la tierra.",
+        "Kozela unos 20 minutos, asta ke este muy blandika. Eskurrela, deshala enfriar i esprimela kon fuersa para kitarle el agua. Kortala menudo.",
+        "Mesklala kon la patata, los guevos, el pan raspado, la sal i la pimienta.",
+        "Aze keftikas chikas i friyelas en 1 cm de azeite kayente, unos 3 minutos de kada lado, asta ke se doren.",
+        "Eskurrelas enriva de papel i sirvelas kon limon."
+      ]
     },
     {
-      "id": "fritada", "name": "Fritada de espinaka", "en": "Spinach and cheese bake", "region": "east",
-      "places": [["Salonica", 5], ["Izmir", 38], ["Rhodes", 118]], "serves": "Serves 6",
+      "id": "fritada",
+      "name": "Fritada de espinaka",
+      "en": "Spinach and cheese bake",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Serves 6",
       "story": "A fritada is a thick baked omelet full of vegetables. Every Ottoman Sephardi kitchen had its own, made with spinach, leeks, eggplant or zucchini, cut in squares and eaten warm or cold.",
-      "ingredients": ["1½ lb (700 g) fresh spinach, or 20 oz (560 g) frozen, thawed", "1 cup (150 g) crumbled feta", "½ cup (50 g) grated kashkaval or Parmesan", "4 eggs", "3 tbsp olive oil", "Salt"],
-      "steps": ["Wilt fresh spinach in a dry pot. Squeeze the spinach (fresh or frozen) very dry and chop it.", "Beat the eggs, then mix in the cheeses and spinach. Add salt with care.", "Put the oil in a baking dish and heat it in the oven at 375°F (190°C) for 5 minutes.", "Pour in the mixture and bake for 35 to 40 minutes, until puffed and browned.", "Cut in squares. It is good warm or cold."],
-      "photo": null
+      "ingredients": [
+        "1½ lb (700 g) fresh spinach, or 20 oz (560 g) frozen, thawed",
+        "1 cup (150 g) crumbled feta",
+        "½ cup (50 g) grated kashkaval or Parmesan",
+        "4 eggs",
+        "3 tbsp olive oil",
+        "Salt"
+      ],
+      "steps": [
+        "Wilt fresh spinach in a dry pot. Squeeze the spinach (fresh or frozen) very dry and chop it.",
+        "Beat the eggs, then mix in the cheeses and spinach. Add salt with care.",
+        "Put the oil in a baking dish and heat it in the oven at 375°F (190°C) for 5 minutes.",
+        "Pour in the mixture and bake for 35 to 40 minutes, until puffed and browned.",
+        "Cut in squares. It is good warm or cold."
+      ],
+      "photo": null,
+      "en_es": "Gratinado de espinacas y queso",
+      "serves_es": "Para 6",
+      "story_es": "Una fritada es una tortilla gruesa, horneada y llena de verduras. Cada cocina sefardí otomana tenía la suya, de espinacas, puerros, berenjena o calabacín, cortada en cuadrados y comida caliente o fría.",
+      "ingredients_es": [
+        "700 g de espinacas frescas, o 560 g congeladas y descongeladas",
+        "1 taza (150 g) de feta desmenuzado",
+        "½ taza (50 g) de kashkaval o parmesano rallado",
+        "4 huevos",
+        "3 cucharadas de aceite de oliva",
+        "Sal"
+      ],
+      "steps_es": [
+        "Saltea las espinacas frescas en una olla seca hasta que se ablanden. Exprime bien las espinacas (frescas o congeladas) y pícalas.",
+        "Bate los huevos y mezcla los quesos y las espinacas. Sala con cuidado.",
+        "Pon el aceite en una fuente de horno y caliéntalo en el horno a 190 °C durante 5 minutos.",
+        "Vierte la mezcla y hornea de 35 a 40 minutos, hasta que se infle y se dore.",
+        "Córtala en cuadrados. Está buena caliente o fría."
+      ],
+      "en_lad": "Fritada de espinaka kon kezo",
+      "serves_lad": "Para 6",
+      "story_lad": "Una fritada es una tortiya godra, echa al orno i yena de zarzavatas. Kada kuzina sefaradi otomana tenia la suya, de espinaka, de prasa, de berendjena o de kalavasa, kortada en kuadrados i komida kayente o friya.",
+      "ingredients_lad": [
+        "700 g de espinaka fresko, o 560 g djelado i deshelado",
+        "1 taza (150 g) de kezo blanko (feta) desmenuzado",
+        "½ taza (50 g) de kashkaval o parmezano raspado",
+        "4 guevos",
+        "3 kucharas de azeite de oliva",
+        "Sal"
+      ],
+      "steps_lad": [
+        "Echa la espinaka fresko en una tendjere seka asta ke se amoleske. Esprime bien la espinaka (fresko o djelado) i kortala.",
+        "Bate los guevos i mesklales los kezos i la espinaka. Echa poka sal.",
+        "Echa el azeite en una tepsi i kayentalo en el orno a 190 °C por 5 minutos.",
+        "Echa la meskla i dexala en el orno de 35 a 40 minutos, asta ke se alevante i se dore.",
+        "Kortala en kuadrados. Es buena kayente o friya."
+      ]
     },
     {
-      "id": "borekas", "name": "Borekas de kezo", "en": "Cheese turnovers", "region": "east",
-      "places": [["Istanbul", 18], ["Izmir", 38], ["Sarajevo", 106]], "serves": "Makes about 24",
+      "id": "borekas",
+      "name": "Borekas de kezo",
+      "en": "Cheese turnovers",
+      "region": "east",
+      "places": [
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Sarajevo",
+          106
+        ]
+      ],
+      "serves": "Makes about 24",
       "story": "Borekas take their name from the Turkish börek. In Ladino homes they were the pastry of Friday and of Shabbat morning, half-moons sealed with a hand-pinched edge.",
-      "ingredients": ["Dough: 3 cups (375 g) flour, ½ cup (120 ml) oil, ½ cup (120 ml) warm water, 1 tsp salt", "Filling: 1 cup (150 g) crumbled feta, ½ cup (50 g) grated kashkaval or Parmesan, 1 egg", "Topping: 1 egg yolk and sesame seeds"],
-      "steps": ["Mix the dough ingredients into a soft, smooth dough. Let it rest for 15 minutes.", "Mix the filling.", "Roll walnut-sized balls of dough into 3½-inch (9 cm) rounds. Put a spoonful of filling in the middle and fold into half-moons.", "Seal the edges by pinching and folding them over, or press with a fork.", "Brush with egg yolk, sprinkle with sesame, and bake at 375°F (190°C) for 25 to 30 minutes, until golden."],
-      "photo": { "file": "img/borekas.jpg", "caption": "Cheese and potato borekas", "credit": "Shlomif (English Wikipedia)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Bourekas.jpg" }
+      "ingredients": [
+        "Dough: 3 cups (375 g) flour, ½ cup (120 ml) oil, ½ cup (120 ml) warm water, 1 tsp salt",
+        "Filling: 1 cup (150 g) crumbled feta, ½ cup (50 g) grated kashkaval or Parmesan, 1 egg",
+        "Topping: 1 egg yolk and sesame seeds"
+      ],
+      "steps": [
+        "Mix the dough ingredients into a soft, smooth dough. Let it rest for 15 minutes.",
+        "Mix the filling.",
+        "Roll walnut-sized balls of dough into 3½-inch (9 cm) rounds. Put a spoonful of filling in the middle and fold into half-moons.",
+        "Seal the edges by pinching and folding them over, or press with a fork.",
+        "Brush with egg yolk, sprinkle with sesame, and bake at 375°F (190°C) for 25 to 30 minutes, until golden."
+      ],
+      "photo": {
+        "file": "img/borekas.jpg",
+        "caption": "Cheese and potato borekas",
+        "credit": "Shlomif (English Wikipedia)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bourekas.jpg",
+        "caption_es": "Borekas de queso y de patata",
+        "caption_lad": "Borekas de kezo i de patata"
+      },
+      "en_es": "Empanadillas de queso",
+      "serves_es": "Unas 24 piezas",
+      "story_es": "Las borekas toman su nombre del börek turco. En las casas ladinas eran el hojaldre del viernes y de la mañana de Shabat: medias lunas cerradas con un borde pellizcado a mano.",
+      "ingredients_es": [
+        "Masa: 3 tazas (375 g) de harina, ½ taza (120 ml) de aceite, ½ taza (120 ml) de agua tibia, 1 cucharadita de sal",
+        "Relleno: 1 taza (150 g) de feta desmenuzado, ½ taza (50 g) de kashkaval o parmesano rallado, 1 huevo",
+        "Para cubrir: 1 yema de huevo y semillas de sésamo"
+      ],
+      "steps_es": [
+        "Mezcla los ingredientes de la masa hasta tener una masa blanda y lisa. Déjala reposar 15 minutos.",
+        "Mezcla el relleno.",
+        "Estira bolitas de masa del tamaño de una nuez en círculos de 9 cm. Pon una cucharadita de relleno en el centro y dóblalas en media luna.",
+        "Cierra los bordes pellizcándolos y doblándolos, o apriétalos con un tenedor.",
+        "Píntalas con yema, espolvorea sésamo y hornéalas a 190 °C de 25 a 30 minutos, hasta que se doren."
+      ],
+      "en_lad": "Borekas de kezo",
+      "serves_lad": "Unas 24",
+      "story_lad": "Las borekas tienen su nombre del börek turko. En las kazas ladinas eran el pastel del viernes i de la manyana de Shabat: medias lunas serradas kon un repulgo echo kon la mano.",
+      "ingredients_lad": [
+        "Masa: 3 tazas (375 g) de arina, ½ taza (120 ml) de azeite, ½ taza (120 ml) de agua tibia, 1 kucharika de sal",
+        "Gomo: 1 taza (150 g) de kezo blanko (feta) desmenuzado, ½ taza (50 g) de kashkaval o parmezano raspado, 1 guevo",
+        "Para enriva: 1 yema de guevo i susam"
+      ],
+      "steps_lad": [
+        "Meskla lo de la masa asta tener una masa blandika i lisa. Deshala repozar 15 minutos.",
+        "Meskla el gomo.",
+        "Estende bolikas de masa del grandor de una muez en redondos de 9 cm. Mete una kucharika de gomo en el medio i dobla en media luna.",
+        "Serra los kantos apretandolos i doblandolos kon los dedos, o apretalos kon un pirón.",
+        "Untalas kon yema, echa susam enriva i metelas al orno a 190 °C de 25 a 30 minutos, asta ke se doren."
+      ]
     },
     {
-      "id": "agristada", "name": "Peshkado kon agristada", "en": "Fish in egg-lemon sauce", "region": "east",
-      "places": [["Salonica", 5], ["Rhodes", 118], ["Istanbul", 18]], "serves": "Serves 4",
+      "id": "agristada",
+      "name": "Peshkado kon agristada",
+      "en": "Fish in egg-lemon sauce",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Rhodes",
+          118
+        ],
+        [
+          "Istanbul",
+          18
+        ]
+      ],
+      "serves": "Serves 4",
       "story": "Agristada is the Sephardi egg-lemon sauce, a cousin of Greek avgolemono. Because it uses no butter or milk, it can be served with fish, meat or vegetables. Many families served it with fish on Friday night.",
-      "ingredients": ["1½ lb (700 g) white fish fillets, such as cod or sea bass", "2 eggs", "Juice of 2 lemons", "1 cup (240 ml) fish or vegetable broth", "1 tbsp flour", "Salt", "Chopped parsley"],
-      "steps": ["Poach the fish gently in salted water or broth for 8 to 10 minutes. Lift it onto a platter and keep 1 cup of the liquid.", "Whisk the eggs, lemon juice and flour until smooth.", "Slowly whisk in the warm cooking liquid.", "Stir over low heat until the sauce thickens. Do not let it boil, or it will curdle.", "Pour over the fish and scatter with parsley. Serve warm or cold."],
-      "photo": { "file": "img/agristada.jpg", "caption": "Agristada, as made in the Balkans", "credit": "assayas (Hebrew Wikipedia)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Agristada.jpg" }
+      "ingredients": [
+        "1½ lb (700 g) white fish fillets, such as cod or sea bass",
+        "2 eggs",
+        "Juice of 2 lemons",
+        "1 cup (240 ml) fish or vegetable broth",
+        "1 tbsp flour",
+        "Salt",
+        "Chopped parsley"
+      ],
+      "steps": [
+        "Poach the fish gently in salted water or broth for 8 to 10 minutes. Lift it onto a platter and keep 1 cup of the liquid.",
+        "Whisk the eggs, lemon juice and flour until smooth.",
+        "Slowly whisk in the warm cooking liquid.",
+        "Stir over low heat until the sauce thickens. Do not let it boil, or it will curdle.",
+        "Pour over the fish and scatter with parsley. Serve warm or cold."
+      ],
+      "photo": {
+        "file": "img/agristada.jpg",
+        "caption": "Agristada, as made in the Balkans",
+        "credit": "assayas (Hebrew Wikipedia)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Agristada.jpg",
+        "caption_es": "Agristada, como se hace en los Balcanes",
+        "caption_lad": "Agristada, komo se aze en los Balkanes"
+      },
+      "en_es": "Pescado en salsa de huevo y limón",
+      "serves_es": "Para 4",
+      "story_es": "La agristada es la salsa sefardí de huevo y limón, prima del avgolemono griego. Como no lleva mantequilla ni leche, se puede servir con pescado, carne o verduras. Muchas familias la servían con pescado el viernes por la noche.",
+      "ingredients_es": [
+        "700 g de filetes de pescado blanco, como bacalao o lubina",
+        "2 huevos",
+        "El zumo de 2 limones",
+        "1 taza (240 ml) de caldo de pescado o de verduras",
+        "1 cucharada de harina",
+        "Sal",
+        "Perejil picado"
+      ],
+      "steps_es": [
+        "Escalfa el pescado con suavidad en agua con sal o en caldo, de 8 a 10 minutos. Pásalo a una fuente, mantenlo caliente y guarda 1 taza del líquido.",
+        "Bate los huevos, el zumo de limón y la harina hasta que quede liso.",
+        "Añade poco a poco el líquido caliente, sin dejar de batir.",
+        "Remueve a fuego lento hasta que la salsa espese. No dejes que hierva, o se cortará.",
+        "Viértela sobre el pescado y espolvorea el perejil. Sírvelo caliente o frío."
+      ],
+      "en_lad": "Peshkado kon salsa de guevo i limon",
+      "serves_lad": "Para 4",
+      "story_lad": "La agristada es la salsa sefaradi de guevo i limon, prima del avgolemono grego. Komo no tiene manteka ni leche, se puede servir kon peshkado, karne o zarzavatas. Munchas famiyas la servian kon peshkado el viernes en la noche.",
+      "ingredients_lad": [
+        "700 g de peshkado blanko en filetes, komo bakalao o levrek",
+        "2 guevos",
+        "La agua de 2 limones",
+        "1 taza (240 ml) de kaldo de peshkado o de zarzavatas",
+        "1 kuchara de arina",
+        "Sal",
+        "Perejil kortado"
+      ],
+      "steps_lad": [
+        "Koze el peshkado kon kudiado en agua kon sal o en kaldo, de 8 a 10 minutos. Pasalo a un platón, guadralo kayente i aparta 1 taza del kaldo.",
+        "Bate los guevos, la agua de limon i la arina asta ke kede liso.",
+        "Echa el kaldo kayente poko a poko, sin deshar de batir.",
+        "Menea a fuego basho asta ke la salsa se espese. No la deshes buyir, ke se korta.",
+        "Echala enriva del peshkado i echa el perejil. Sirvelo kayente o friyo."
+      ]
     },
     {
-      "id": "yaprakes", "name": "Yaprakes de oja", "en": "Stuffed vine leaves", "region": "east",
-      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Makes about 30",
+      "id": "yaprakes",
+      "name": "Yaprakes de oja",
+      "en": "Stuffed vine leaves",
+      "region": "east",
+      "places": [
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Makes about 30",
       "story": "Stuffed foods, rolled in a leaf or packed into a hollowed vegetable, belong to Sukkot, the harvest festival, when a full table is a sign of plenty. Yaprak is the Turkish word for leaf, and oja is the Ladino one.",
-      "ingredients": ["1 jar (16 oz / 450 g) vine leaves, rinsed", "1 lb (450 g) ground beef", "½ cup (100 g) short-grain rice", "1 onion, grated", "2 tbsp chopped parsley", "Salt and pepper", "Juice of 1 lemon", "2 tbsp olive oil"],
-      "steps": ["Mix the meat, rice, onion, parsley, salt and pepper.", "Lay a leaf shiny side down. Put a tablespoon of filling near the stem end, fold in the sides and roll up firmly.", "Line a pot with torn leaves and pack the rolls in tightly, seam side down.", "Add the oil, lemon juice and water almost to cover. Weigh the rolls down with a small plate.", "Simmer, covered, for about 1 hour, until the rice is tender."],
-      "photo": { "file": "img/yaprakes.jpg", "caption": "Stuffed vine leaves with meat, Turkey", "credit": "E4024", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Etli_yaprak_sarma_in_Turkey.jpg" }
+      "ingredients": [
+        "1 jar (16 oz / 450 g) vine leaves, rinsed",
+        "1 lb (450 g) ground beef",
+        "½ cup (100 g) short-grain rice",
+        "1 onion, grated",
+        "2 tbsp chopped parsley",
+        "Salt and pepper",
+        "Juice of 1 lemon",
+        "2 tbsp olive oil"
+      ],
+      "steps": [
+        "Mix the meat, rice, onion, parsley, salt and pepper.",
+        "Lay a leaf shiny side down. Put a tablespoon of filling near the stem end, fold in the sides and roll up firmly.",
+        "Line a pot with torn leaves and pack the rolls in tightly, seam side down.",
+        "Add the oil, lemon juice and water almost to cover. Weigh the rolls down with a small plate.",
+        "Simmer, covered, for about 1 hour, until the rice is tender."
+      ],
+      "photo": {
+        "file": "img/yaprakes.jpg",
+        "caption": "Stuffed vine leaves with meat, Turkey",
+        "credit": "E4024",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Etli_yaprak_sarma_in_Turkey.jpg",
+        "caption_es": "Hojas de parra rellenas de carne, Turquía",
+        "caption_lad": "Ojas de parra yenas de karne, Turkia"
+      },
+      "en_es": "Hojas de parra rellenas",
+      "serves_es": "Unas 30 piezas",
+      "story_es": "Los alimentos rellenos, enrollados en una hoja o metidos en una verdura vaciada, pertenecen a Sucot, la fiesta de la cosecha, cuando una mesa llena es señal de abundancia. Yaprak es la palabra turca para hoja, y oja la ladina.",
+      "ingredients_es": [
+        "1 frasco (450 g) de hojas de parra, enjuagadas",
+        "450 g de carne picada de ternera",
+        "½ taza (100 g) de arroz de grano corto",
+        "1 cebolla rallada",
+        "2 cucharadas de perejil picado",
+        "Sal y pimienta",
+        "El zumo de 1 limón",
+        "2 cucharadas de aceite de oliva"
+      ],
+      "steps_es": [
+        "Mezcla la carne, el arroz, la cebolla, el perejil, la sal y la pimienta.",
+        "Pon una hoja con el lado brillante hacia abajo. Coloca una cucharada de relleno cerca del tallo, dobla los lados y enróllala bien apretada.",
+        "Cubre el fondo de una olla con hojas rotas y coloca los rollitos muy juntos, con el cierre hacia abajo.",
+        "Añade el aceite, el zumo de limón y agua casi hasta cubrirlos. Ponles encima un plato pequeño como peso.",
+        "Cuece tapado alrededor de 1 hora, hasta que el arroz esté tierno."
+      ],
+      "en_lad": "Ojas de parra yenas",
+      "serves_lad": "Unas 30",
+      "story_lad": "Las komidas yenas, embueltas en una oja o metidas en una zarzavata vaziada, son de Sukot, la fiesta de la koshecha, kuando una meza yena es sinyal de abondansia. Yaprak es la palavra turka para oja, i oja es la ladina.",
+      "ingredients_lad": [
+        "1 kavanoz (450 g) de ojas de parra, lavadas",
+        "450 g de karne de vaka molida",
+        "½ taza (100 g) de arroz de grano kurto",
+        "1 sevoya raspada",
+        "2 kucharas de perejil kortado",
+        "Sal i pimienta",
+        "La agua de 1 limon",
+        "2 kucharas de azeite de oliva"
+      ],
+      "steps_lad": [
+        "Meskla la karne, el arroz, la sevoya, el perejil, la sal i la pimienta.",
+        "Mete una oja kon el lado briyante abasho. Mete una kuchara de gomo serka del rabiko, dobla los lados i embuelvela bien apretada.",
+        "Kovija el fondo de una tendjere kon ojas rotas i mete los yaprakes muy apretados, kon la serradura abasho.",
+        "Echa el azeite, la agua de limon i agua kaje asta kovijarlos. Meteles un platiko enriva por peso.",
+        "Dexalos kozer tapados mas o menos 1 ora, asta ke el arroz este blandiko."
+      ]
     },
     {
-      "id": "rodanchas", "name": "Rodanchas de kalavasa", "en": "Pumpkin pastry coils", "region": "east",
-      "places": [["Salonica", 5], ["Rhodes", 118]], "serves": "Makes about 12", "music": "amsterdam",
+      "id": "rodanchas",
+      "name": "Rodanchas de kalavasa",
+      "en": "Pumpkin pastry coils",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Makes about 12",
+      "music": "amsterdam",
       "story": "Little roses of filo dough filled with pumpkin, from Salonica. Pumpkin is one of the blessed foods of Rosh Hashanah, and Greek Sephardi families also bake rodanchas for Sukkot.",
-      "ingredients": ["2 cups (450 g) pumpkin purée, cooked and well drained", "⅓ cup (65 g) sugar", "½ cup (60 g) chopped walnuts", "1 tsp cinnamon", "12 sheets filo dough", "4 tbsp (60 ml) oil or melted butter"],
-      "steps": ["Cook the pumpkin purée with the sugar in a pan until thick. Stir in the walnuts and cinnamon and let it cool.", "Brush one filo sheet with oil, fold it in half lengthwise, and brush again.", "Spread a line of filling along one long edge and roll it into a thin rope.", "Coil the rope loosely into a spiral, like a rose, and set it on a baking sheet.", "Brush the tops with oil and bake at 350°F (175°C) for 25 to 30 minutes, until crisp."],
-      "photo": null
+      "ingredients": [
+        "2 cups (450 g) pumpkin purée, cooked and well drained",
+        "⅓ cup (65 g) sugar",
+        "½ cup (60 g) chopped walnuts",
+        "1 tsp cinnamon",
+        "12 sheets filo dough",
+        "4 tbsp (60 ml) oil or melted butter"
+      ],
+      "steps": [
+        "Cook the pumpkin purée with the sugar in a pan until thick. Stir in the walnuts and cinnamon and let it cool.",
+        "Brush one filo sheet with oil, fold it in half lengthwise, and brush again.",
+        "Spread a line of filling along one long edge and roll it into a thin rope.",
+        "Coil the rope loosely into a spiral, like a rose, and set it on a baking sheet.",
+        "Brush the tops with oil and bake at 350°F (175°C) for 25 to 30 minutes, until crisp."
+      ],
+      "photo": null,
+      "en_es": "Rosas de hojaldre con calabaza",
+      "serves_es": "Unas 12 piezas",
+      "story_es": "Pequeñas rosas de masa filo rellenas de calabaza, de Salónica. La calabaza es uno de los alimentos bendecidos de Rosh Hashaná, y las familias sefardíes de Grecia también hornean rodanchas para Sucot.",
+      "ingredients_es": [
+        "2 tazas (450 g) de puré de calabaza, cocido y bien escurrido",
+        "⅓ taza (65 g) de azúcar",
+        "½ taza (60 g) de nueces picadas",
+        "1 cucharadita de canela",
+        "12 hojas de masa filo",
+        "4 cucharadas (60 ml) de aceite o mantequilla derretida"
+      ],
+      "steps_es": [
+        "Cocina el puré de calabaza con el azúcar en una sartén hasta que espese. Añade las nueces y la canela y deja enfriar.",
+        "Pinta con aceite una hoja de filo, dóblala por la mitad a lo largo y vuelve a pintarla.",
+        "Extiende una línea de relleno a lo largo de un borde largo y enróllala en un cordón fino.",
+        "Enrolla el cordón en espiral suelta, como una rosa, y ponlo en una bandeja de horno.",
+        "Pinta la parte de arriba con aceite y hornea a 175 °C de 25 a 30 minutos, hasta que estén crujientes."
+      ],
+      "en_lad": "Rodanchas de kalavasa",
+      "serves_lad": "Unas 12",
+      "story_lad": "Rozikas de masa de filo yenas de kalavasa, de Saloniko. La kalavasa es una de las komidas de las berahot de Rosh Ashana, i las famiyas sefaradis de Gresia azen rodanchas tambien para Sukot.",
+      "ingredients_lad": [
+        "2 tazas (450 g) de kalavasa kocha i apretada, bien eskurrida",
+        "⅓ taza (65 g) de asukar",
+        "½ taza (60 g) de muezes kortadas",
+        "1 kucharika de kanela",
+        "12 ojas de filo",
+        "4 kucharas (60 ml) de azeite o manteka deretida"
+      ],
+      "steps_lad": [
+        "Aze la kalavasa kon la asukar en una sartén asta ke se espese. Echa las muezes i la kanela i deshala enfriar.",
+        "Unta una oja de filo kon azeite, doblala en dos a lo largo i untala otra vez.",
+        "Echa una linya de gomo a lo largo de un kanto i embuelvela en un kordon delgado.",
+        "Embuelve el kordon en kulebra floshika, komo una roza, i metela en una tepsi.",
+        "Unta enriva kon azeite i metelas al orno a 175 °C de 25 a 30 minutos, asta ke esten krokantes."
+      ]
     },
     {
-      "id": "pepitada", "name": "Pepitada", "en": "Melon-seed milk", "region": "east",
-      "places": [["Salonica", 5], ["Istanbul", 18], ["Sofia", 104]], "serves": "Makes about 4 glasses", "music": "larissa",
+      "id": "pepitada",
+      "name": "Pepitada",
+      "en": "Melon-seed milk",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Sofia",
+          104
+        ]
+      ],
+      "serves": "Makes about 4 glasses",
+      "music": "larissa",
       "story": "Sephardim in Greece, Turkey and Bulgaria break the Yom Kippur fast with this sweet, milky drink. Families save and dry the seeds of the summer's melons for it. The name comes from pepita, a seed.",
-      "ingredients": ["1 cup (about 120 g) dried cantaloupe seeds", "4 cups (1 liter) water", "Sugar to taste", "A few drops of rose water or vanilla (optional)"],
-      "steps": ["Toast the dried seeds in a dry pan over low heat for a few minutes, without letting them brown.", "Grind them finely and tie them in a cloth bag or cheesecloth.", "Soak the bag in the water for several hours, squeezing it from time to time, until the water is white and milky.", "Squeeze the bag dry and discard the seeds.", "Sweeten, add rose water if you like, and chill."],
-      "photo": null
+      "ingredients": [
+        "1 cup (about 120 g) dried cantaloupe seeds",
+        "4 cups (1 liter) water",
+        "Sugar to taste",
+        "A few drops of rose water or vanilla (optional)"
+      ],
+      "steps": [
+        "Toast the dried seeds in a dry pan over low heat for a few minutes, without letting them brown.",
+        "Grind them finely and tie them in a cloth bag or cheesecloth.",
+        "Soak the bag in the water for several hours, squeezing it from time to time, until the water is white and milky.",
+        "Squeeze the bag dry and discard the seeds.",
+        "Sweeten, add rose water if you like, and chill."
+      ],
+      "photo": null,
+      "en_es": "Leche de pepitas de melón",
+      "serves_es": "Unos 4 vasos",
+      "story_es": "Los sefardíes de Grecia, Turquía y Bulgaria rompen el ayuno de Yom Kipur con esta bebida dulce y lechosa. Las familias guardan y secan las pepitas de los melones del verano para prepararla. El nombre viene de pepita, una semilla.",
+      "ingredients_es": [
+        "1 taza (unos 120 g) de pepitas de melón secas",
+        "4 tazas (1 litro) de agua",
+        "Azúcar al gusto",
+        "Unas gotas de agua de rosas o de vainilla (opcional)"
+      ],
+      "steps_es": [
+        "Tuesta las pepitas secas en una sartén sin aceite a fuego bajo unos minutos, sin que se doren.",
+        "Muélelas finas y átalas en una bolsa de tela o una gasa.",
+        "Deja la bolsa en remojo en el agua varias horas, exprimiéndola de vez en cuando, hasta que el agua quede blanca como leche.",
+        "Exprime bien la bolsa y tira las pepitas.",
+        "Endulza, añade agua de rosas si quieres y enfría."
+      ],
+      "en_lad": "Leche de pepitas de melon",
+      "serves_lad": "Unos 4 vazos",
+      "story_lad": "Los sefaradis de Gresia, de Turkia i de Bulgaria kortan el tanit de Kipur kon esta beveraje dulse, komo leche. Las famiyas guadran i sekan las pepitas de los melones del enverano para azerla. El nombre viene de pepita, una simiente.",
+      "ingredients_lad": [
+        "1 taza (unos 120 g) de pepitas de melon sekas",
+        "4 tazas (1 litro) de agua",
+        "Asukar komo te plaze",
+        "Unas gotas de agua de roza o de vanilia (si keres)"
+      ],
+      "steps_lad": [
+        "Tosta las pepitas sekas en una sartén sin azeite a fuego basho unos minutos, sin ke se doren.",
+        "Muelelas fino i atalas en una bolsika de pano o de gaza.",
+        "Desha la bolsika en remojo en el agua unas kuantas oras, esprimiendola de vez en kuando, asta ke el agua se aga blanka komo leche.",
+        "Esprime bien la bolsika i echa las pepitas.",
+        "Echale asukar, agua de roza si keres, i enfriala."
+      ]
     },
     {
-      "id": "bimuelos", "name": "Bimuelos", "en": "Hanukkah fritters in syrup", "region": "east",
-      "places": [["Istanbul", 18], ["Izmir", 38], ["Salonica", 5]], "serves": "Makes about 30",
+      "id": "bimuelos",
+      "name": "Bimuelos",
+      "en": "Hanukkah fritters in syrup",
+      "region": "east",
+      "places": [
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Salonica",
+          5
+        ]
+      ],
+      "serves": "Makes about 30",
       "story": "Fried in oil in memory of the oil that lasted eight days, bimuelos are the Hanukkah sweet from Izmir to Salonica. The word is the Ladino form of the Spanish buñuelo.",
-      "ingredients": ["1 packet (2¼ tsp) dry yeast", "1¼ cups (300 ml) warm water", "1 tsp sugar", "2 cups (250 g) flour", "½ tsp salt", "Oil for frying", "Syrup: 1 cup (200 g) sugar, ½ cup (120 ml) water, ½ cup (170 g) honey, 1 tsp lemon juice", "Cinnamon"],
-      "steps": ["Mix the yeast, sugar and warm water and leave for 5 minutes.", "Beat in the flour and salt to a sticky batter. Cover and let it rise for about an hour, until bubbly.", "Boil the syrup ingredients for 5 minutes and keep warm.", "Heat 2 inches (5 cm) of oil to 360°F (180°C). Drop in spoonfuls of batter, dipping the spoon in water each time, and fry until golden all over.", "Drain, dip in the warm syrup, and dust with cinnamon."],
-      "photo": { "file": "img/bimuelos.jpg", "caption": "Lokma at the Galata Bridge, Istanbul: the Turkish fritter closest to bimuelos", "credit": "Benreis", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Lokma_Galata_Bridge.JPG" }
+      "ingredients": [
+        "1 packet (2¼ tsp) dry yeast",
+        "1¼ cups (300 ml) warm water",
+        "1 tsp sugar",
+        "2 cups (250 g) flour",
+        "½ tsp salt",
+        "Oil for frying",
+        "Syrup: 1 cup (200 g) sugar, ½ cup (120 ml) water, ½ cup (170 g) honey, 1 tsp lemon juice",
+        "Cinnamon"
+      ],
+      "steps": [
+        "Mix the yeast, sugar and warm water and leave for 5 minutes.",
+        "Beat in the flour and salt to a sticky batter. Cover and let it rise for about an hour, until bubbly.",
+        "Boil the syrup ingredients for 5 minutes and keep warm.",
+        "Heat 2 inches (5 cm) of oil to 360°F (180°C). Drop in spoonfuls of batter, dipping the spoon in water each time, and fry until golden all over.",
+        "Drain, dip in the warm syrup, and dust with cinnamon."
+      ],
+      "photo": {
+        "file": "img/bimuelos.jpg",
+        "caption": "Lokma at the Galata Bridge, Istanbul: the Turkish fritter closest to bimuelos",
+        "credit": "Benreis",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lokma_Galata_Bridge.JPG",
+        "caption_es": "Lokma junto al puente de Gálata, Estambul: la fritura turca más parecida a los bimuelos",
+        "caption_lad": "Lokma al lado de la kuprí de Galata, Kushta: la fritura turka mas paresida a los bimuelos"
+      },
+      "en_es": "Buñuelos de Janucá en almíbar",
+      "serves_es": "Unas 30 piezas",
+      "story_es": "Fritos en aceite en memoria del aceite que duró ocho días, los bimuelos son el dulce de Janucá desde Esmirna hasta Salónica. La palabra es la forma ladina del buñuelo español.",
+      "ingredients_es": [
+        "1 sobre (7 g) de levadura seca",
+        "1¼ tazas (300 ml) de agua tibia",
+        "1 cucharadita de azúcar",
+        "2 tazas (250 g) de harina",
+        "½ cucharadita de sal",
+        "Aceite para freír",
+        "Almíbar: 1 taza (200 g) de azúcar, ½ taza (120 ml) de agua, ½ taza (170 g) de miel, 1 cucharadita de zumo de limón",
+        "Canela"
+      ],
+      "steps_es": [
+        "Mezcla la levadura, el azúcar y el agua tibia y deja reposar 5 minutos.",
+        "Incorpora la harina y la sal batiendo hasta tener una masa pegajosa. Tápala y déjala subir alrededor de una hora, hasta que haga burbujas.",
+        "Hierve los ingredientes del almíbar 5 minutos y mantenlo caliente.",
+        "Calienta 5 cm de aceite a 180 °C. Echa cucharadas de masa, mojando la cuchara en agua cada vez, y fríelas hasta que se doren por todos lados.",
+        "Escúrrelos, báñalos en el almíbar caliente y espolvoréalos con canela."
+      ],
+      "en_lad": "Bimuelos de Hanuka kon shurup",
+      "serves_lad": "Unos 30",
+      "story_lad": "Fritos en azeite en memoria del azeite ke duro ocho dias, los bimuelos son el dulse de Hanuka de Izmir asta Saloniko. La palavra es la forma ladina del buñuelo espanyol.",
+      "ingredients_lad": [
+        "1 paketiko (7 g) de mayadura seka",
+        "1¼ tazas (300 ml) de agua tibia",
+        "1 kucharika de asukar",
+        "2 tazas (250 g) de arina",
+        "½ kucharika de sal",
+        "Azeite para frir",
+        "Shurup: 1 taza (200 g) de asukar, ½ taza (120 ml) de agua, ½ taza (170 g) de miel, 1 kucharika de agua de limon",
+        "Kanela"
+      ],
+      "steps_lad": [
+        "Meskla la mayadura, la asukar i el agua tibia i desha repozar 5 minutos.",
+        "Echa la arina i la sal i bate asta tener una masa pegajoza. Tapala i deshala levdar una ora mas o menos, asta ke aga ampoyas.",
+        "Aze buyir lo del shurup 5 minutos i guadralo kayente.",
+        "Kayenta 5 cm de azeite a 180 °C. Echa kucharadas de masa, mojando la kuchara en agua kada vez, i friyelos asta ke se doren de todos los lados.",
+        "Eskurrelos, mojalos en el shurup kayente i echales kanela."
+      ]
     },
     {
-      "id": "bimbriyo", "name": "Dulse de bimbriyo", "en": "Quince paste", "region": "east",
-      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Makes one 8-inch (20 cm) slab",
+      "id": "bimbriyo",
+      "name": "Dulse de bimbriyo",
+      "en": "Quince paste",
+      "region": "east",
+      "places": [
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Makes one 8-inch (20 cm) slab",
       "story": "Sephardi hostesses kept sweet preserves on hand to offer guests with a glass of water. Quince paste, membrillo in Spanish and bimbriyo in Ladino, is the oldest of them and a fruit for Tu BiShvat, the new year of the trees.",
-      "ingredients": ["3 lb (1.4 kg) quinces", "About 4 cups (800 g) sugar", "Juice of 1 lemon"],
-      "steps": ["Wash the quinces and simmer them whole in water for 40 minutes, until soft.", "Peel and core them and purée the flesh. Weigh it and add the same weight of sugar.", "Cook with the lemon juice over low heat, stirring often, for 1 to 1½ hours, until deep red and so thick that a spoon leaves a trail.", "Spread in a lined pan and let it set for a day or two.", "Cut in squares or diamonds."],
-      "photo": { "file": "img/bimbriyo.jpg", "caption": "Quince paste (dulce de membrillo)", "credit": "Javier Lastras", "license": "CC BY 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dulce_de_Membrillo.jpg" }
+      "ingredients": [
+        "3 lb (1.4 kg) quinces",
+        "About 4 cups (800 g) sugar",
+        "Juice of 1 lemon"
+      ],
+      "steps": [
+        "Wash the quinces and simmer them whole in water for 40 minutes, until soft.",
+        "Peel and core them and purée the flesh. Weigh it and add the same weight of sugar.",
+        "Cook with the lemon juice over low heat, stirring often, for 1 to 1½ hours, until deep red and so thick that a spoon leaves a trail.",
+        "Spread in a lined pan and let it set for a day or two.",
+        "Cut in squares or diamonds."
+      ],
+      "photo": {
+        "file": "img/bimbriyo.jpg",
+        "caption": "Quince paste (dulce de membrillo)",
+        "credit": "Javier Lastras",
+        "license": "CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dulce_de_Membrillo.jpg",
+        "caption_es": "Dulce de membrillo",
+        "caption_lad": "Dulse de bimbriyo"
+      },
+      "en_es": "Dulce de membrillo",
+      "serves_es": "Una plancha de 20 cm",
+      "story_es": "Las anfitrionas sefardíes siempre tenían dulces de fruta a mano para ofrecer a las visitas con un vaso de agua. El dulce de membrillo, bimbriyo en ladino, es el más antiguo de todos y una fruta de Tu Bishvat, el año nuevo de los árboles.",
+      "ingredients_es": [
+        "1,4 kg de membrillos",
+        "Unas 4 tazas (800 g) de azúcar",
+        "El zumo de 1 limón"
+      ],
+      "steps_es": [
+        "Lava los membrillos y cuécelos enteros en agua 40 minutos, hasta que estén blandos.",
+        "Pélalos, quítales el corazón y haz un puré con la pulpa. Pésalo y añade el mismo peso de azúcar.",
+        "Cuécelo con el zumo de limón a fuego bajo, removiendo a menudo, de 1 a 1½ horas, hasta que tome un color rojo oscuro y esté tan espeso que la cuchara deje surco.",
+        "Extiéndelo en un molde forrado y déjalo cuajar uno o dos días.",
+        "Córtalo en cuadrados o en rombos."
+      ],
+      "en_lad": "Dulse de bimbriyo",
+      "serves_lad": "Una plancha de 20 cm",
+      "story_lad": "Las balabayas sefaradis siempre tenian dulses de fruta en kaza para ofreserles a las vijitas kon un vazo de agua. El dulse de bimbriyo, membrillo en espanyol, es el mas viejo de todos i una fruta de Tu biShvat, Las Frutas, el anyo muevo de los arvoles.",
+      "ingredients_lad": [
+        "1,4 kg de bimbriyos",
+        "Unas 4 tazas (800 g) de asukar",
+        "La agua de 1 limon"
+      ],
+      "steps_lad": [
+        "Lava los bimbriyos i kozelos enteros en agua 40 minutos, asta ke esten blandos.",
+        "Mondalos, kitales el meoyo i apreta la karne asta azerla puré. Pezala i echale el mizmo peso de asukar.",
+        "Kozelo kon la agua de limon a fuego basho, meneando a menudo, de 1 a 1½ oras, asta ke se aga kolorado eskuro i tan espeso ke la kuchara desha un kamino.",
+        "Estendelo en una tepsi kon papel i deshalo kuajar uno o dos dias.",
+        "Kortalo en kuadrados o en rombos."
+      ]
     },
     {
-      "id": "fazuelos", "name": "Fazuelos", "en": "Purim pastry spirals", "region": "east",
-      "places": [["Istanbul", 18], ["Izmir", 38], ["Tétouan", 53]], "serves": "Makes about 20",
+      "id": "fazuelos",
+      "name": "Fazuelos",
+      "en": "Purim pastry spirals",
+      "region": "east",
+      "places": [
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Tétouan",
+          53
+        ]
+      ],
+      "serves": "Makes about 20",
       "story": "Thin ribbons of dough, rolled into spirals on a fork as they fry, then soaked in honey syrup. They go back to medieval Spain and were already printed in a Spanish cookbook of 1599. Sephardim eat them at Purim, from Turkey to Morocco.",
-      "ingredients": ["2 eggs", "1 tbsp oil", "Pinch of salt", "About 1¼ cups (160 g) flour", "Oil for frying", "Syrup: 1 cup (200 g) sugar, ½ cup (120 ml) water, 2 tbsp honey, 1 tsp lemon juice", "Chopped walnuts and cinnamon"],
-      "steps": ["Beat the eggs, oil and salt, then work in enough flour for a firm, smooth dough. Rest it for 30 minutes.", "Roll the dough out paper-thin and cut it into strips about 1½ inches (4 cm) wide.", "Heat 2 inches (5 cm) of oil. Dip the end of a strip, catch it with a fork, and turn the fork so the strip winds into a spiral as it fries.", "Fry until pale gold and drain.", "Boil the syrup for 5 minutes, drizzle it over, and sprinkle with walnuts and cinnamon."],
-      "photo": { "file": "img/fazuelos.jpg", "caption": "Fazuelos", "credit": "Peteravivangel", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Fazuelos_sephradic.jpg" }
+      "ingredients": [
+        "2 eggs",
+        "1 tbsp oil",
+        "Pinch of salt",
+        "About 1¼ cups (160 g) flour",
+        "Oil for frying",
+        "Syrup: 1 cup (200 g) sugar, ½ cup (120 ml) water, 2 tbsp honey, 1 tsp lemon juice",
+        "Chopped walnuts and cinnamon"
+      ],
+      "steps": [
+        "Beat the eggs, oil and salt, then work in enough flour for a firm, smooth dough. Rest it for 30 minutes.",
+        "Roll the dough out paper-thin and cut it into strips about 1½ inches (4 cm) wide.",
+        "Heat 2 inches (5 cm) of oil. Dip the end of a strip, catch it with a fork, and turn the fork so the strip winds into a spiral as it fries.",
+        "Fry until pale gold and drain.",
+        "Boil the syrup for 5 minutes, drizzle it over, and sprinkle with walnuts and cinnamon."
+      ],
+      "photo": {
+        "file": "img/fazuelos.jpg",
+        "caption": "Fazuelos",
+        "credit": "Peteravivangel",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Fazuelos_sephradic.jpg",
+        "caption_es": "Fazuelos",
+        "caption_lad": "Fazuelos"
+      },
+      "en_es": "Espirales fritas de Purim",
+      "serves_es": "Unas 20 piezas",
+      "story_es": "Tiras finas de masa que se enrollan en espiral con un tenedor mientras se fríen y luego se empapan en almíbar de miel. Vienen de la España medieval y ya aparecían en un recetario español impreso en 1599. Los sefardíes las comen en Purim, desde Turquía hasta Marruecos.",
+      "ingredients_es": [
+        "2 huevos",
+        "1 cucharada de aceite",
+        "Una pizca de sal",
+        "Alrededor de 1¼ tazas (160 g) de harina",
+        "Aceite para freír",
+        "Almíbar: 1 taza (200 g) de azúcar, ½ taza (120 ml) de agua, 2 cucharadas de miel, 1 cucharadita de zumo de limón",
+        "Nueces picadas y canela"
+      ],
+      "steps_es": [
+        "Bate los huevos, el aceite y la sal y añade harina hasta tener una masa firme y lisa. Déjala reposar 30 minutos.",
+        "Estira la masa muy fina y córtala en tiras de 4 cm de ancho.",
+        "Calienta 5 cm de aceite. Mete la punta de una tira, sujétala con un tenedor y gíralo para que la tira se enrolle en espiral mientras se fríe.",
+        "Fríe hasta que estén apenas doradas y escúrrelas.",
+        "Hierve el almíbar 5 minutos, viértelo por encima y espolvorea nueces y canela."
+      ],
+      "en_lad": "Fazuelos de Purim",
+      "serves_lad": "Unos 20",
+      "story_lad": "Tiras delgadas de masa ke se embuelven en kulebra kon un pirón mientras se friyen, i despues se mojan en shurup de miel. Vienen de la Espanya de la edad media i ya estavan en un livro de kuzina espanyol estampado en 1599. Los sefaradis los komen en Purim, de Turkia asta Maroko.",
+      "ingredients_lad": [
+        "2 guevos",
+        "1 kuchara de azeite",
+        "Un poko de sal",
+        "Mas o menos 1¼ tazas (160 g) de arina",
+        "Azeite para frir",
+        "Shurup: 1 taza (200 g) de asukar, ½ taza (120 ml) de agua, 2 kucharas de miel, 1 kucharika de agua de limon",
+        "Muezes kortadas i kanela"
+      ],
+      "steps_lad": [
+        "Bate los guevos, el azeite i la sal i echa arina asta tener una masa firme i lisa. Deshala repozar 30 minutos.",
+        "Estende la masa muy delgada i kortala en tiras de 4 cm de ancho.",
+        "Kayenta 5 cm de azeite. Mete la punta de una tira, tomala kon un pirón i bolta el pirón para ke la tira se embuelva en kulebra mientras se friye.",
+        "Friyelos asta ke esten apenas dorados i eskurrelos.",
+        "Aze buyir el shurup 5 minutos, echalo enriva i echa muezes i kanela."
+      ]
     },
     {
-      "id": "haroset", "name": "Haroset", "en": "Passover date and fruit paste", "region": "east",
-      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Makes about 2 cups", "music": "morocco",
+      "id": "haroset",
+      "name": "Haroset",
+      "en": "Passover date and fruit paste",
+      "region": "east",
+      "places": [
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Makes about 2 cups",
+      "music": "morocco",
       "story": "On the Seder plate, haroset stands for the mortar the Israelites made as slaves in Egypt. Ashkenazim make it with apples, while Sephardim cook dates and raisins into a dark, sticky paste.",
-      "ingredients": ["1 cup (150 g) pitted dates", "½ cup (75 g) raisins", "1 apple, peeled and grated", "Juice and grated zest of 1 orange", "½ cup (60 g) chopped walnuts", "½ cup (120 ml) sweet red wine", "½ tsp cinnamon"],
-      "steps": ["Put the dates, raisins, apple, orange juice and zest in a pan with water just to cover.", "Simmer for about 20 minutes, until everything is soft.", "Mash or blend into a thick paste.", "Stir in the wine, walnuts and cinnamon, and cook for a few more minutes if it is too loose.", "Cool before serving."],
-      "photo": { "file": "img/haroset.jpg", "caption": "Two kinds of haroset with matzah", "credit": "Newmila", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Matzah_and_haroset.jpg" }
+      "ingredients": [
+        "1 cup (150 g) pitted dates",
+        "½ cup (75 g) raisins",
+        "1 apple, peeled and grated",
+        "Juice and grated zest of 1 orange",
+        "½ cup (60 g) chopped walnuts",
+        "½ cup (120 ml) sweet red wine",
+        "½ tsp cinnamon"
+      ],
+      "steps": [
+        "Put the dates, raisins, apple, orange juice and zest in a pan with water just to cover.",
+        "Simmer for about 20 minutes, until everything is soft.",
+        "Mash or blend into a thick paste.",
+        "Stir in the wine, walnuts and cinnamon, and cook for a few more minutes if it is too loose.",
+        "Cool before serving."
+      ],
+      "photo": {
+        "file": "img/haroset.jpg",
+        "caption": "Two kinds of haroset with matzah",
+        "credit": "Newmila",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Matzah_and_haroset.jpg",
+        "caption_es": "Dos clases de haroset con matzá",
+        "caption_lad": "Dos modos de haroset kon matsá"
+      },
+      "en_es": "Pasta de dátiles y fruta para Pésaj",
+      "serves_es": "Unas 2 tazas",
+      "story_es": "En el plato del Séder, el haroset representa la argamasa que los israelitas hacían como esclavos en Egipto. Los asquenazíes lo preparan con manzanas; los sefardíes cuecen dátiles y pasas hasta lograr una pasta oscura y pegajosa.",
+      "ingredients_es": [
+        "1 taza (150 g) de dátiles sin hueso",
+        "½ taza (75 g) de pasas",
+        "1 manzana pelada y rallada",
+        "El zumo y la ralladura de 1 naranja",
+        "½ taza (60 g) de nueces picadas",
+        "½ taza (120 ml) de vino tinto dulce",
+        "½ cucharadita de canela"
+      ],
+      "steps_es": [
+        "Pon los dátiles, las pasas, la manzana y el zumo y la ralladura de naranja en una olla, con agua justo hasta cubrir.",
+        "Cuece unos 20 minutos, hasta que todo esté blando.",
+        "Aplástalo o tritúralo hasta tener una pasta espesa.",
+        "Incorpora el vino, las nueces y la canela, y cuécelo unos minutos más si está demasiado suelto.",
+        "Déjalo enfriar antes de servir."
+      ],
+      "en_lad": "Haroset de datiles para Pesah",
+      "serves_lad": "Unas 2 tazas",
+      "story_lad": "En el plato del Seder, el haroset es la mezkla de lodo ke los djudios azian komo esklavos en Ayifto. Los ashkenazim lo azen kon mansanas; los sefaradis kozen datiles i pasas asta tener una pasta eskura i pegajoza.",
+      "ingredients_lad": [
+        "1 taza (150 g) de datiles sin kuesko",
+        "½ taza (75 g) de pasas",
+        "1 mansana mondada i raspada",
+        "La agua i la kashkara raspada de 1 portokal",
+        "½ taza (60 g) de muezes kortadas",
+        "½ taza (120 ml) de vino kolorado dulse",
+        "½ kucharika de kanela"
+      ],
+      "steps_lad": [
+        "Mete los datiles, las pasas, la mansana i la agua i la kashkara de portokal en una tendjere, kon agua djusto para kovijarlos.",
+        "Kozelos unos 20 minutos, asta ke todo este blando.",
+        "Apretalo o muelelo asta tener una pasta espesa.",
+        "Echa el vino, las muezes i la kanela, i dexalo kozer unos minutos mas si esta muy aguado.",
+        "Deshalo enfriar antes de servir."
+      ]
     },
     {
-      "id": "mina", "name": "Mina de espinaka", "en": "Passover matzah pie", "region": "east",
-      "places": [["Istanbul", 18], ["Izmir", 38], ["Rhodes", 118]], "serves": "Serves 8",
+      "id": "mina",
+      "name": "Mina de espinaka",
+      "en": "Passover matzah pie",
+      "region": "east",
+      "places": [
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Rhodes",
+          118
+        ]
+      ],
+      "serves": "Serves 8",
       "story": "During Passover, when there is no bread or pastry, Sephardim soften sheets of matzah and layer them like dough around a filling of spinach and cheese, or of meat.",
-      "ingredients": ["4 to 5 sheets matzah", "1½ lb (700 g) spinach, cooked, squeezed dry and chopped", "1 cup (150 g) crumbled feta", "1 cup (225 g) cottage or farmer cheese", "4 eggs", "2 tbsp olive oil", "Salt"],
-      "steps": ["Dip the matzah sheets in warm water for a few seconds, then lay them between towels until soft.", "Mix the spinach, cheeses and 3 of the eggs.", "Line an oiled baking dish with half the matzah, spread the filling, and cover with the rest.", "Beat the last egg with the oil and brush it over the top.", "Bake at 350°F (175°C) for 40 to 45 minutes, until golden."],
-      "photo": null
+      "ingredients": [
+        "4 to 5 sheets matzah",
+        "1½ lb (700 g) spinach, cooked, squeezed dry and chopped",
+        "1 cup (150 g) crumbled feta",
+        "1 cup (225 g) cottage or farmer cheese",
+        "4 eggs",
+        "2 tbsp olive oil",
+        "Salt"
+      ],
+      "steps": [
+        "Dip the matzah sheets in warm water for a few seconds, then lay them between towels until soft.",
+        "Mix the spinach, cheeses and 3 of the eggs.",
+        "Line an oiled baking dish with half the matzah, spread the filling, and cover with the rest.",
+        "Beat the last egg with the oil and brush it over the top.",
+        "Bake at 350°F (175°C) for 40 to 45 minutes, until golden."
+      ],
+      "photo": null,
+      "en_es": "Pastel de matzá para Pésaj",
+      "serves_es": "Para 8",
+      "story_es": "Durante Pésaj, cuando no hay pan ni hojaldre, los sefardíes ablandan hojas de matzá y las colocan en capas como si fueran masa, alrededor de un relleno de espinacas y queso o de carne.",
+      "ingredients_es": [
+        "4 o 5 hojas de matzá",
+        "700 g de espinacas, cocidas, bien exprimidas y picadas",
+        "1 taza (150 g) de feta desmenuzado",
+        "1 taza (225 g) de requesón",
+        "4 huevos",
+        "2 cucharadas de aceite de oliva",
+        "Sal"
+      ],
+      "steps_es": [
+        "Moja las hojas de matzá en agua tibia unos segundos y déjalas entre paños hasta que se ablanden.",
+        "Mezcla las espinacas, los quesos y 3 de los huevos.",
+        "Forra una fuente aceitada con la mitad de la matzá, extiende el relleno y cúbrelo con el resto.",
+        "Bate el último huevo con el aceite y pinta la superficie.",
+        "Hornea a 175 °C de 40 a 45 minutos, hasta que se dore."
+      ],
+      "en_lad": "Mina de matsá para Pesah",
+      "serves_lad": "Para 8",
+      "story_lad": "En Pesah, kuando no ay pan ni pastel, los sefaradis amoleskan ojas de matsá i las meten kapa sovre kapa, komo una masa, aderedor de un gomo de espinaka i kezo, o de karne.",
+      "ingredients_lad": [
+        "4 o 5 ojas de matsá",
+        "700 g de espinaka, kocha, bien esprimida i kortada",
+        "1 taza (150 g) de kezo blanko (feta) desmenuzado",
+        "1 taza (225 g) de kezo fresko",
+        "4 guevos",
+        "2 kucharas de azeite de oliva",
+        "Sal"
+      ],
+      "steps_lad": [
+        "Moja las ojas de matsá en agua tibia unos segundos i deshalas entre pedasos de pano asta ke se amoleskan.",
+        "Meskla la espinaka, los kezos i 3 de los guevos.",
+        "Kovija una tepsi untada kon azeite kon la mitad de la matsá, estende el gomo i kovijalo kon el resto.",
+        "Bate el ultimo guevo kon el azeite i unta enriva.",
+        "Metela al orno a 175 °C de 40 a 45 minutos, asta ke se dore."
+      ]
     },
     {
-      "id": "sutlach", "name": "Sutlach", "en": "Rice-flour milk pudding", "region": "east",
-      "places": [["Istanbul", 18], ["Izmir", 38], ["Salonica", 5]], "serves": "Serves 6",
+      "id": "sutlach",
+      "name": "Sutlach",
+      "en": "Rice-flour milk pudding",
+      "region": "east",
+      "places": [
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Izmir",
+          38
+        ],
+        [
+          "Salonica",
+          5
+        ]
+      ],
+      "serves": "Serves 6",
       "story": "On Shavuot, the holiday of the Torah, Sephardim eat dairy dishes. Sutlach, from the Turkish sütlaç, is the classic one: a smooth milk pudding dusted with cinnamon, often with a letter or a pattern drawn on top.",
-      "ingredients": ["4 cups (1 liter) whole milk", "⅓ cup (50 g) rice flour", "½ cup (100 g) sugar", "1 tsp rose water or vanilla (optional)", "Cinnamon"],
-      "steps": ["Whisk the rice flour into 1 cup of cold milk until smooth.", "Heat the rest of the milk with the sugar until it steams.", "Whisk in the rice-flour mixture and stir constantly over low heat for 15 to 20 minutes, until it coats the spoon thickly.", "Stir in the rose water and pour into bowls.", "Chill, then dust with cinnamon."],
-      "photo": { "file": "img/sutlach.jpg", "caption": "Sütlaç, the Turkish milk pudding", "credit": "E4024", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_(Turkish_rice_pudding).jpeg" }
+      "ingredients": [
+        "4 cups (1 liter) whole milk",
+        "⅓ cup (50 g) rice flour",
+        "½ cup (100 g) sugar",
+        "1 tsp rose water or vanilla (optional)",
+        "Cinnamon"
+      ],
+      "steps": [
+        "Whisk the rice flour into 1 cup of cold milk until smooth.",
+        "Heat the rest of the milk with the sugar until it steams.",
+        "Whisk in the rice-flour mixture and stir constantly over low heat for 15 to 20 minutes, until it coats the spoon thickly.",
+        "Stir in the rose water and pour into bowls.",
+        "Chill, then dust with cinnamon."
+      ],
+      "photo": {
+        "file": "img/sutlach.jpg",
+        "caption": "Sütlaç, the Turkish milk pudding",
+        "credit": "E4024",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_(Turkish_rice_pudding).jpeg",
+        "caption_es": "Sütlaç, la crema de leche turca",
+        "caption_lad": "Sütlaç, la krema de leche turka"
+      },
+      "en_es": "Crema de leche y harina de arroz",
+      "serves_es": "Para 6",
+      "story_es": "En Shavuot, la fiesta de la Torá, los sefardíes comen platos lácteos. El sutlach, del turco sütlaç, es el clásico: una crema lisa de leche espolvoreada con canela, a menudo con una letra o un dibujo trazado encima.",
+      "ingredients_es": [
+        "4 tazas (1 litro) de leche entera",
+        "⅓ taza (50 g) de harina de arroz",
+        "½ taza (100 g) de azúcar",
+        "1 cucharadita de agua de rosas o de vainilla (opcional)",
+        "Canela"
+      ],
+      "steps_es": [
+        "Disuelve la harina de arroz en 1 taza de leche fría hasta que no queden grumos.",
+        "Calienta el resto de la leche con el azúcar hasta que humee.",
+        "Incorpora la mezcla de harina de arroz batiendo y remueve sin parar a fuego bajo de 15 a 20 minutos, hasta que cubra la cuchara con espesor.",
+        "Añade el agua de rosas y reparte en cuencos.",
+        "Enfría y espolvorea con canela."
+      ],
+      "en_lad": "Sutlach de leche i arina de arroz",
+      "serves_lad": "Para 6",
+      "story_lad": "En Shavuot, la fiesta de la Ley, los sefaradis komen komidas de leche. El sutlach, del turko sütlaç, es el klasiko: una krema lisa de leche kon kanela enriva, munchas vezes kon una letra o un dibujo echo enriva.",
+      "ingredients_lad": [
+        "4 tazas (1 litro) de leche",
+        "⅓ taza (50 g) de arina de arroz",
+        "½ taza (100 g) de asukar",
+        "1 kucharika de agua de roza o de vanilia (si keres)",
+        "Kanela"
+      ],
+      "steps_lad": [
+        "Deshaze la arina de arroz en 1 taza de leche friya asta ke no keden bolikas.",
+        "Kayenta el resto de la leche kon la asukar asta ke eche umo.",
+        "Echa la meskla de arina de arroz batiendo i menea sin deshar a fuego basho de 15 a 20 minutos, asta ke kovije la kuchara espeso.",
+        "Echa el agua de roza i reparte en kupitas.",
+        "Enfrialo i echale kanela enriva."
+      ]
     },
     {
-      "id": "lentejas", "name": "Lentejas kon arroz", "en": "Lentils with rice", "region": "east",
-      "places": [["Salonica", 5], ["Istanbul", 18], ["Jerusalem", 21]], "serves": "Serves 4",
+      "id": "lentejas",
+      "name": "Lentejas kon arroz",
+      "en": "Lentils with rice",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Jerusalem",
+          21
+        ]
+      ],
+      "serves": "Serves 4",
       "story": "Lentils are round, with no opening, like grief that has no words. Before the fast of Tisha B'Av, which mourns the destruction of the Temple, many Sephardi families eat a plain meal of lentils, rice and a hard-boiled egg.",
-      "ingredients": ["1 cup (200 g) brown lentils", "1 cup (200 g) long-grain rice", "2 large onions, sliced", "4 tbsp olive oil", "1 tsp cumin (optional)", "Salt and pepper"],
-      "steps": ["Simmer the lentils in plenty of water for 15 minutes, until nearly tender. Drain and keep the liquid.", "Fry the onions slowly in the oil until deep brown. Set half aside.", "Add the rice, lentils, cumin, salt and 2 cups (480 ml) of the lentil liquid to the pot.", "Cover and cook on low heat for 18 to 20 minutes, until the rice is done.", "Serve topped with the reserved onions."],
-      "photo": { "file": "img/lentejas.jpg", "caption": "Lentils and rice, Syrian style", "credit": "Bazel", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg" }
+      "ingredients": [
+        "1 cup (200 g) brown lentils",
+        "1 cup (200 g) long-grain rice",
+        "2 large onions, sliced",
+        "4 tbsp olive oil",
+        "1 tsp cumin (optional)",
+        "Salt and pepper"
+      ],
+      "steps": [
+        "Simmer the lentils in plenty of water for 15 minutes, until nearly tender. Drain and keep the liquid.",
+        "Fry the onions slowly in the oil until deep brown. Set half aside.",
+        "Add the rice, lentils, cumin, salt and 2 cups (480 ml) of the lentil liquid to the pot.",
+        "Cover and cook on low heat for 18 to 20 minutes, until the rice is done.",
+        "Serve topped with the reserved onions."
+      ],
+      "photo": {
+        "file": "img/lentejas.jpg",
+        "caption": "Lentils and rice, Syrian style",
+        "credit": "Bazel",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg",
+        "caption_es": "Lentejas con arroz, al estilo sirio",
+        "caption_lad": "Lentejas kon arroz, a la manera siriana"
+      },
+      "en_es": "Lentejas con arroz",
+      "serves_es": "Para 4",
+      "story_es": "Las lentejas son redondas, sin abertura, como el duelo que no tiene palabras. Antes del ayuno de Tishá be-Av, que llora la destrucción del Templo, muchas familias sefardíes comen una comida sencilla de lentejas, arroz y un huevo duro.",
+      "ingredients_es": [
+        "1 taza (200 g) de lentejas pardinas",
+        "1 taza (200 g) de arroz de grano largo",
+        "2 cebollas grandes en juliana",
+        "4 cucharadas de aceite de oliva",
+        "1 cucharadita de comino (opcional)",
+        "Sal y pimienta"
+      ],
+      "steps_es": [
+        "Cuece las lentejas en abundante agua 15 minutos, hasta que estén casi tiernas. Escúrrelas y guarda el caldo.",
+        "Fríe las cebollas despacio en el aceite hasta que estén bien doradas. Aparta la mitad.",
+        "Añade a la olla el arroz, las lentejas, el comino, la sal y 2 tazas (480 ml) del caldo de las lentejas.",
+        "Tapa y cuece a fuego bajo de 18 a 20 minutos, hasta que el arroz esté hecho.",
+        "Sirve con la cebolla reservada por encima."
+      ],
+      "en_lad": "Lentejas kon arroz",
+      "serves_lad": "Para 4",
+      "story_lad": "Las lentejas son redondas, sin boka, komo el dolor ke no tiene palavras. Antes del tanit de Tisha beAv, ke yora la destruksion del Bet aMikdash, munchas famiyas sefaradis komen una komida senziya de lentejas, arroz i un guevo duro.",
+      "ingredients_lad": [
+        "1 taza (200 g) de lentejas",
+        "1 taza (200 g) de arroz de grano largo",
+        "2 sevoyas grandes kortadas en tiras",
+        "4 kucharas de azeite de oliva",
+        "1 kucharika de kimyon (si keres)",
+        "Sal i pimienta"
+      ],
+      "steps_lad": [
+        "Koze las lentejas en muncha agua 15 minutos, asta ke esten kaje blandas. Eskurrelas i guadra el kaldo.",
+        "Frie las sevoyas de espasio en el azeite asta ke esten bien doradas. Aparta la mitad.",
+        "Echa en la tendjere el arroz, las lentejas, el kimyon, la sal i 2 tazas (480 ml) del kaldo de las lentejas.",
+        "Tapa i desha kozer a fuego basho de 18 a 20 minutos, asta ke el arroz este echo.",
+        "Sirve kon la sevoya apartada enriva."
+      ]
     },
     {
-      "id": "haminados", "name": "Guevos haminados", "en": "Slow-cooked brown eggs", "region": "east",
-      "places": [["Salonica", 5], ["Istanbul", 18], ["Sarajevo", 106]], "serves": "Makes 12",
+      "id": "haminados",
+      "name": "Guevos haminados",
+      "en": "Slow-cooked brown eggs",
+      "region": "east",
+      "places": [
+        [
+          "Salonica",
+          5
+        ],
+        [
+          "Istanbul",
+          18
+        ],
+        [
+          "Sarajevo",
+          106
+        ]
+      ],
+      "serves": "Makes 12",
       "story": "Haminados comes from hamin, the warm pot left in the oven from Friday to Saturday, when Jewish law forbids lighting a fire. The eggs cook all night beside it and come out chestnut brown and creamy.",
-      "ingredients": ["12 eggs", "The dry skins of 8 to 10 yellow onions", "2 tbsp used coffee grounds (optional)", "2 tbsp olive oil", "1 tsp salt"],
-      "steps": ["Put half the onion skins in a pot, lay the eggs on top, and cover with the rest.", "Add the coffee grounds, oil, salt and water to cover.", "Bring to a boil, then turn the heat as low as it will go, or move the pot to a 200°F (95°C) oven.", "Cook for at least 6 hours, or overnight. Add water if needed.", "Serve whole with the Shabbat meal, or cut open beside borekas."],
-      "photo": { "file": "img/haminados.jpg", "caption": "Guevos haminados, whole and halved", "credit": "Ll1324", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Huevos_Haminados_shelled_and_unshelled.jpg" }
+      "ingredients": [
+        "12 eggs",
+        "The dry skins of 8 to 10 yellow onions",
+        "2 tbsp used coffee grounds (optional)",
+        "2 tbsp olive oil",
+        "1 tsp salt"
+      ],
+      "steps": [
+        "Put half the onion skins in a pot, lay the eggs on top, and cover with the rest.",
+        "Add the coffee grounds, oil, salt and water to cover.",
+        "Bring to a boil, then turn the heat as low as it will go, or move the pot to a 200°F (95°C) oven.",
+        "Cook for at least 6 hours, or overnight. Add water if needed.",
+        "Serve whole with the Shabbat meal, or cut open beside borekas."
+      ],
+      "photo": {
+        "file": "img/haminados.jpg",
+        "caption": "Guevos haminados, whole and halved",
+        "credit": "Ll1324",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Huevos_Haminados_shelled_and_unshelled.jpg",
+        "caption_es": "Huevos haminados, enteros y partidos",
+        "caption_lad": "Guevos haminados, enteros i partidos"
+      },
+      "en_es": "Huevos haminados, cocidos lentamente",
+      "serves_es": "12 huevos",
+      "story_es": "Haminados viene de hamin, la olla caliente que se deja en el horno del viernes al sábado, cuando la ley judía prohíbe encender fuego. Los huevos se cuecen toda la noche a su lado y salen de color castaño y cremosos.",
+      "ingredients_es": [
+        "12 huevos",
+        "Las pieles secas de 8 a 10 cebollas amarillas",
+        "2 cucharadas de posos de café (opcional)",
+        "2 cucharadas de aceite de oliva",
+        "1 cucharadita de sal"
+      ],
+      "steps_es": [
+        "Pon la mitad de las pieles de cebolla en una olla, coloca encima los huevos y cúbrelos con el resto.",
+        "Añade los posos de café, el aceite, la sal y agua hasta cubrir.",
+        "Lleva a ebullición y baja el fuego al mínimo, o pasa la olla al horno a 95 °C.",
+        "Cuece al menos 6 horas, o toda la noche. Añade agua si hace falta.",
+        "Sírvelos enteros con la comida de Shabat, o abiertos junto a las borekas."
+      ],
+      "en_lad": "Guevos haminados",
+      "serves_lad": "12 guevos",
+      "story_lad": "Haminados viene de hamin, la tendjere kayente ke se desha en el orno del viernes al Shabat, kuando la Ley no permete ensender fuego. Los guevos se kozen toda la noche a su lado i salen de kolor kastanya i kremozos.",
+      "ingredients_lad": [
+        "12 guevos",
+        "Las kashkaras sekas de 8 a 10 sevoyas amariyas",
+        "2 kucharas de kafe ya echo (el pozo)",
+        "2 kucharas de azeite de oliva",
+        "1 kucharika de sal"
+      ],
+      "steps_lad": [
+        "Mete la mitad de las kashkaras de sevoya en una tendjere, mete los guevos enriva i kovijalos kon el resto.",
+        "Echa el kafe, el azeite, la sal i agua ke los kovije.",
+        "Aze buyir i abasha el fuego lo mas ke se puede, o pasa la tendjere al orno a 95 °C.",
+        "Desha kozer a lo menos 6 oras, o toda la noche. Echa agua si es menester.",
+        "Sirvelos enteros kon la komida de Shabat, o aviertos al lado de las borekas."
+      ]
     },
     {
-      "id": "dafina", "name": "Dafina", "en": "Moroccan Shabbat stew", "region": "maghreb",
-      "places": [["Fez", 51], ["Meknes", 61], ["Casablanca", 62], ["Tétouan", 53]], "serves": "Serves 8",
+      "id": "dafina",
+      "name": "Dafina",
+      "en": "Moroccan Shabbat stew",
+      "region": "maghreb",
+      "places": [
+        [
+          "Fez",
+          51
+        ],
+        [
+          "Meknes",
+          61
+        ],
+        [
+          "Casablanca",
+          62
+        ],
+        [
+          "Tétouan",
+          53
+        ]
+      ],
+      "serves": "Serves 8",
       "story": "The name comes from an Arabic word for something buried or covered: the pot is sealed before Shabbat and left to cook until Saturday lunch. In Spain the same pot was called adafina, and Inquisition records cite cooking it as evidence that a converso still lived as a Jew.",
-      "ingredients": ["2 lb (900 g) beef brisket or chuck, in large pieces", "1 cup (200 g) chickpeas, soaked overnight", "1 cup (180 g) wheat berries, tied loosely in cheesecloth", "6 small potatoes, peeled", "6 eggs in their shells", "1 head of garlic, whole", "6 pitted dates", "2 tbsp honey", "2 tsp sweet paprika, 1 tsp turmeric, ½ tsp cinnamon", "3 tbsp oil", "Salt and pepper"],
-      "steps": ["Put the oil, garlic and chickpeas in a large heavy pot. Add the meat, potatoes, dates and the wheat bundle.", "Sprinkle with the spices, honey, salt and pepper, and tuck the eggs in between.", "Add water to cover and bring to a boil on Friday afternoon.", "Cover tightly and move to a 200°F (95°C) oven.", "Leave until Saturday lunch, 14 to 18 hours. Serve each part on its own platter: meat, potatoes, eggs, wheat and chickpeas."],
-      "photo": { "file": "img/dafina.jpg", "caption": "Chamin, as the Shabbat stew is called in Israel", "credit": "AlexMilkis (English Wikipedia)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Chamin.jpg" }
+      "ingredients": [
+        "2 lb (900 g) beef brisket or chuck, in large pieces",
+        "1 cup (200 g) chickpeas, soaked overnight",
+        "1 cup (180 g) wheat berries, tied loosely in cheesecloth",
+        "6 small potatoes, peeled",
+        "6 eggs in their shells",
+        "1 head of garlic, whole",
+        "6 pitted dates",
+        "2 tbsp honey",
+        "2 tsp sweet paprika, 1 tsp turmeric, ½ tsp cinnamon",
+        "3 tbsp oil",
+        "Salt and pepper"
+      ],
+      "steps": [
+        "Put the oil, garlic and chickpeas in a large heavy pot. Add the meat, potatoes, dates and the wheat bundle.",
+        "Sprinkle with the spices, honey, salt and pepper, and tuck the eggs in between.",
+        "Add water to cover and bring to a boil on Friday afternoon.",
+        "Cover tightly and move to a 200°F (95°C) oven.",
+        "Leave until Saturday lunch, 14 to 18 hours. Serve each part on its own platter: meat, potatoes, eggs, wheat and chickpeas."
+      ],
+      "photo": {
+        "file": "img/dafina.jpg",
+        "caption": "Chamin, as the Shabbat stew is called in Israel",
+        "credit": "AlexMilkis (English Wikipedia)",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Chamin.jpg",
+        "caption_es": "Jamín, como se llama el guiso de Shabat en Israel",
+        "caption_lad": "Hamin, komo se yama la komida de Shabat en Israel"
+      },
+      "en_es": "Guiso marroquí de Shabat",
+      "serves_es": "Para 8",
+      "story_es": "El nombre viene de una palabra árabe para algo enterrado o cubierto: la olla se sella antes de Shabat y se deja cocer hasta el almuerzo del sábado. En España la misma olla se llamaba adafina, y los registros de la Inquisición citan su preparación como prueba de que un converso seguía viviendo como judío.",
+      "ingredients_es": [
+        "900 g de pecho o aguja de ternera, en trozos grandes",
+        "1 taza (200 g) de garbanzos, en remojo desde la noche anterior",
+        "1 taza (180 g) de granos de trigo, atados flojos en una gasa",
+        "6 patatas pequeñas peladas",
+        "6 huevos con cáscara",
+        "1 cabeza de ajos entera",
+        "6 dátiles sin hueso",
+        "2 cucharadas de miel",
+        "2 cucharaditas de pimentón dulce, 1 de cúrcuma, ½ de canela",
+        "3 cucharadas de aceite",
+        "Sal y pimienta"
+      ],
+      "steps_es": [
+        "Pon en una olla grande y pesada el aceite, los ajos y los garbanzos. Añade la carne, las patatas, los dátiles y el atadillo de trigo.",
+        "Espolvorea las especias, la miel, la sal y la pimienta, y coloca los huevos entre todo.",
+        "Cubre con agua y lleva a ebullición el viernes por la tarde.",
+        "Tapa bien y pasa la olla al horno a 95 °C.",
+        "Déjala hasta el almuerzo del sábado, de 14 a 18 horas. Sirve cada parte en su propia fuente: carne, patatas, huevos, trigo y garbanzos."
+      ],
+      "en_lad": "Dafina de Shabat de Maroko",
+      "serves_lad": "Para 8",
+      "story_lad": "El nombre viene de una palavra arabe para lo ke esta enterrado o kovijado: la tendjere se serra antes de Shabat i se desha kozer asta la komida del medio dia de Shabat. En Espanya la mizma tendjere se yamava adafina, i los papeles de la Inkizision dizen ke gizarla era prova ke un konverso ainda bivia komo djudio.",
+      "ingredients_lad": [
+        "900 g de karne de vaka, en pedasos grandes",
+        "1 taza (200 g) de garvansos, en remojo dezde la noche",
+        "1 taza (180 g) de trigo entero, atado floshiko en una gaza",
+        "6 patatas chikas mondadas",
+        "6 guevos kon la kashkara",
+        "1 kavesa de ajo entera",
+        "6 datiles sin kuesko",
+        "2 kucharas de miel",
+        "2 kucharikas de pimienta kolorada dulse, 1 de kurkuma, ½ de kanela",
+        "3 kucharas de azeite",
+        "Sal i pimienta"
+      ],
+      "steps_lad": [
+        "Mete en una tendjere grande i godra el azeite, el ajo i los garvansos. Echa la karne, las patatas, los datiles i el atadijo de trigo.",
+        "Echa las espesias, la miel, la sal i la pimienta, i mete los guevos entre todo.",
+        "Kovija kon agua i aze buyir el viernes a la tadre.",
+        "Tapa bien i pasa la tendjere al orno a 95 °C.",
+        "Deshala asta la komida de Shabat a medio dia, de 14 a 18 oras. Sirve kada koza en su platón: karne, patatas, guevos, trigo i garvansos."
+      ]
     },
     {
-      "id": "mufleta", "name": "Mufleta", "en": "Mimouna crepes with butter and honey", "region": "maghreb",
-      "places": [["Fez", 51], ["Casablanca", 62], ["Marrakech", 284]], "serves": "Makes about 20",
+      "id": "mufleta",
+      "name": "Mufleta",
+      "en": "Mimouna crepes with butter and honey",
+      "region": "maghreb",
+      "places": [
+        [
+          "Fez",
+          51
+        ],
+        [
+          "Casablanca",
+          62
+        ],
+        [
+          "Marrakech",
+          284
+        ]
+      ],
+      "serves": "Makes about 20",
       "story": "On the night Passover ends, Moroccan Jews open their homes for the Mimouna. Neighbors pass from house to house, and the first leavened food after the holiday is a stack of thin, warm mufletas with butter and honey.",
-      "ingredients": ["4 cups (500 g) flour", "1 tsp salt", "1½ cups (360 ml) warm water", "About ½ cup (120 ml) oil, for your hands and the work surface", "Butter and honey, to serve"],
-      "steps": ["Knead the flour, salt and water into a soft dough for 5 minutes. Rest it for 15 minutes.", "Oil your hands and divide the dough into about 20 small balls. Let them sit in a little oil for 15 minutes.", "On an oiled counter, press and stretch each ball with your fingers until it is almost transparent.", "Cook one on a dry pan over medium heat for 30 seconds and flip. Lay the next raw one on top, flip the stack, and keep adding, so the stack grows.", "Serve warm with butter and honey."],
-      "photo": { "file": "img/mufleta.jpg", "caption": "Mufleta for the Mimouna", "credit": "Gilabrand", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Mufletta.JPG" }
+      "ingredients": [
+        "4 cups (500 g) flour",
+        "1 tsp salt",
+        "1½ cups (360 ml) warm water",
+        "About ½ cup (120 ml) oil, for your hands and the work surface",
+        "Butter and honey, to serve"
+      ],
+      "steps": [
+        "Knead the flour, salt and water into a soft dough for 5 minutes. Rest it for 15 minutes.",
+        "Oil your hands and divide the dough into about 20 small balls. Let them sit in a little oil for 15 minutes.",
+        "On an oiled counter, press and stretch each ball with your fingers until it is almost transparent.",
+        "Cook one on a dry pan over medium heat for 30 seconds and flip. Lay the next raw one on top, flip the stack, and keep adding, so the stack grows.",
+        "Serve warm with butter and honey."
+      ],
+      "photo": {
+        "file": "img/mufleta.jpg",
+        "caption": "Mufleta for the Mimouna",
+        "credit": "Gilabrand",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mufletta.JPG",
+        "caption_es": "Mufleta para la Mimuna",
+        "caption_lad": "Mufleta para la Mimuna"
+      },
+      "en_es": "Crepes de la Mimuna con mantequilla y miel",
+      "serves_es": "Unas 20 piezas",
+      "story_es": "La noche en que termina Pésaj, los judíos marroquíes abren sus casas para la Mimuna. Los vecinos pasan de casa en casa, y el primer alimento con levadura después de la fiesta es una pila de mufletas finas y calientes con mantequilla y miel.",
+      "ingredients_es": [
+        "4 tazas (500 g) de harina",
+        "1 cucharadita de sal",
+        "1½ tazas (360 ml) de agua tibia",
+        "Alrededor de ½ taza (120 ml) de aceite, para las manos y la superficie de trabajo",
+        "Mantequilla y miel, para servir"
+      ],
+      "steps_es": [
+        "Amasa la harina, la sal y el agua 5 minutos hasta tener una masa blanda. Déjala reposar 15 minutos.",
+        "Úntate las manos de aceite y divide la masa en unas 20 bolitas. Déjalas 15 minutos en un poco de aceite.",
+        "Sobre la encimera aceitada, aplana y estira cada bolita con los dedos hasta que quede casi transparente.",
+        "Cocina una en una sartén sin aceite a fuego medio 30 segundos y dale la vuelta. Pon la siguiente cruda encima, voltea la pila y sigue añadiendo, de modo que la pila crece.",
+        "Sírvelas calientes con mantequilla y miel."
+      ],
+      "en_lad": "Mufletas de la Mimuna kon manteka i miel",
+      "serves_lad": "Unas 20",
+      "story_lad": "La noche ke se eskapa Pesah, los djudios de Maroko avren sus kazas para la Mimuna. Los vizinos pasan de kaza en kaza, i la primera komida kon levadura despues de la fiesta es una pila de mufletas delgadas i kayentes kon manteka i miel.",
+      "ingredients_lad": [
+        "4 tazas (500 g) de arina",
+        "1 kucharika de sal",
+        "1½ tazas (360 ml) de agua tibia",
+        "Mas o menos ½ taza (120 ml) de azeite, para las manos i la meza",
+        "Manteka i miel, para servir"
+      ],
+      "steps_lad": [
+        "Amasa la arina, la sal i el agua 5 minutos asta tener una masa blandika. Deshala repozar 15 minutos.",
+        "Untate las manos kon azeite i parte la masa en unas 20 bolikas. Deshalas 15 minutos en un poko de azeite.",
+        "Enriva de la meza untada kon azeite, aplasta i estende kada bolika kon los dedos asta ke kede kaje transparente.",
+        "Aze una en una sartén sin azeite a fuego medio 30 segundos i boltala. Mete la sigiente kruda enriva, bolta la pila i sige metiendo, ansina ke la pila se aze mas alta.",
+        "Sirvelas kayentes kon manteka i miel."
+      ]
     },
     {
-      "id": "pandespanya", "name": "Pan d'Espanya", "en": "Sponge cake", "region": "west",
-      "places": [["Amsterdam", 30], ["London", 60], ["Willemstad", 31], ["New York", 6]], "serves": "Serves 10",
+      "id": "pandespanya",
+      "name": "Pan d'Espanya",
+      "en": "Sponge cake",
+      "region": "west",
+      "places": [
+        [
+          "Amsterdam",
+          30
+        ],
+        [
+          "London",
+          60
+        ],
+        [
+          "Willemstad",
+          31
+        ],
+        [
+          "New York",
+          6
+        ]
+      ],
+      "serves": "Serves 10",
       "story": "\"Bread of Spain\" is the sponge cake the Portuguese Jews carried to Amsterdam, London and the Caribbean. It has no butter or milk, so it can follow a meat meal. Made with potato starch instead of flour, it became the Passover cake of Spanish and Portuguese families on both sides of the Atlantic.",
-      "ingredients": ["6 eggs, separated", "1 cup (200 g) sugar", "Grated zest of 1 orange or lemon", "1 cup (125 g) flour, or for Passover ½ cup (60 g) potato starch and ½ cup (65 g) matzah cake meal", "Pinch of salt"],
-      "steps": ["Heat the oven to 350°F (175°C).", "Beat the yolks with half the sugar until thick and pale. Add the zest.", "Beat the whites with the salt until foamy, then add the rest of the sugar and beat until stiff.", "Fold the whites and the sifted flour into the yolks in three turns, gently.", "Bake in an ungreased tube pan for 45 to 50 minutes. Turn it upside down to cool before unmolding."],
-      "photo": { "file": "img/pandespanya.jpg", "caption": "Pão-de-ló de Ovar, the Portuguese sponge cake of the same family", "credit": "Adriao", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:P%C3%A3o-de-l%C3%B3_de_Ovar.jpg" }
+      "ingredients": [
+        "6 eggs, separated",
+        "1 cup (200 g) sugar",
+        "Grated zest of 1 orange or lemon",
+        "1 cup (125 g) flour, or for Passover ½ cup (60 g) potato starch and ½ cup (65 g) matzah cake meal",
+        "Pinch of salt"
+      ],
+      "steps": [
+        "Heat the oven to 350°F (175°C).",
+        "Beat the yolks with half the sugar until thick and pale. Add the zest.",
+        "Beat the whites with the salt until foamy, then add the rest of the sugar and beat until stiff.",
+        "Fold the whites and the sifted flour into the yolks in three turns, gently.",
+        "Bake in an ungreased tube pan for 45 to 50 minutes. Turn it upside down to cool before unmolding."
+      ],
+      "photo": {
+        "file": "img/pandespanya.jpg",
+        "caption": "Pão-de-ló de Ovar, the Portuguese sponge cake of the same family",
+        "credit": "Adriao",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:P%C3%A3o-de-l%C3%B3_de_Ovar.jpg",
+        "caption_es": "Pão-de-ló de Ovar, el bizcocho portugués de la misma familia",
+        "caption_lad": "Pão-de-ló de Ovar, el bizkocho portugez de la mizma famiya"
+      },
+      "en_es": "Bizcocho",
+      "serves_es": "Para 10",
+      "story_es": "El «pan de España» es el bizcocho que los judíos portugueses llevaron a Ámsterdam, Londres y el Caribe. No lleva mantequilla ni leche, así que puede seguir a una comida de carne. Hecho con fécula de patata en lugar de harina, se convirtió en el pastel de Pésaj de las familias españolas y portuguesas a ambos lados del Atlántico.",
+      "ingredients_es": [
+        "6 huevos, con las claras y las yemas separadas",
+        "1 taza (200 g) de azúcar",
+        "La ralladura de 1 naranja o de 1 limón",
+        "1 taza (125 g) de harina o, para Pésaj, ½ taza (60 g) de fécula de patata y ½ taza (65 g) de harina fina de matzá",
+        "Una pizca de sal"
+      ],
+      "steps_es": [
+        "Calienta el horno a 175 °C.",
+        "Bate las yemas con la mitad del azúcar hasta que espesen y blanqueen. Añade la ralladura.",
+        "Bate las claras con la sal hasta que hagan espuma, añade el resto del azúcar y bate a punto de nieve firme.",
+        "Incorpora a las yemas las claras y la harina tamizada en tres veces, con suavidad.",
+        "Hornea en un molde de tubo sin engrasar de 45 a 50 minutos. Dale la vuelta para que se enfríe antes de desmoldarlo."
+      ],
+      "en_lad": "Pandespanya",
+      "serves_lad": "Para 10",
+      "story_lad": "El «pan de Espanya» es el bizkocho ke los djudios portugezes yevaron a Amsterdam, a Londra i a los Karibes. No tiene manteka ni leche, ansina ke se puede komer despues de una komida de karne. Echo kon nisheste de patata en lugar de arina, se izo el pastel de Pesah de las famiyas espanyolas i portugezas de los dos lados del Atlantiko.",
+      "ingredients_lad": [
+        "6 guevos, apartados el blanko i la yema",
+        "1 taza (200 g) de asukar",
+        "La kashkara raspada de 1 portokal o de 1 limon",
+        "1 taza (125 g) de arina o, para Pesah, ½ taza (60 g) de nisheste de patata i ½ taza (65 g) de arina fina de matsá",
+        "Un poko de sal"
+      ],
+      "steps_lad": [
+        "Kayenta el orno a 175 °C.",
+        "Bate las yemas kon la mitad de la asukar asta ke se espesen i se blankeen. Echa la kashkara raspada.",
+        "Bate los blankos kon la sal asta ke agan kumush, echa el resto de la asukar i bate asta ke esten firmes.",
+        "Echa los blankos i la arina pasada por sedaso a las yemas en tres vezes, kon kudiado.",
+        "Metelo al orno en un kalup redondo kon agujero, sin untar, de 45 a 50 minutos. Boltalo para ke se enfrie antes de sakarlo."
+      ]
     },
     {
-      "id": "peshkadofrito", "name": "Peshkado frito", "en": "Fried fish, eaten cold", "region": "west",
-      "places": [["London", 60], ["Amsterdam", 30]], "serves": "Serves 6",
+      "id": "peshkadofrito",
+      "name": "Peshkado frito",
+      "en": "Fried fish, eaten cold",
+      "region": "west",
+      "places": [
+        [
+          "London",
+          60
+        ],
+        [
+          "Amsterdam",
+          30
+        ]
+      ],
+      "serves": "Serves 6",
       "story": "The Portuguese Jews of London fried fish in oil on Friday and ate it cold on Shabbat. English cookbooks of the 1700s printed it as the Jews' way with fish, and many historians trace Britain's fried fish back to this Friday custom.",
-      "ingredients": ["2 lb (900 g) firm white fish, such as cod, haddock or plaice, in portions", "1 cup (125 g) flour", "2 eggs, beaten", "Salt", "Oil for frying", "Lemon wedges"],
-      "steps": ["Salt the fish and leave it for 30 minutes. Pat it dry.", "Dip each piece in flour, then in beaten egg.", "Fry in about ½ inch (1 cm) of oil at 350°F (175°C), 4 to 5 minutes a side, until deep golden.", "Drain on paper.", "Eat it hot, or as the custom was, cold the next day with lemon."],
-      "photo": null
+      "ingredients": [
+        "2 lb (900 g) firm white fish, such as cod, haddock or plaice, in portions",
+        "1 cup (125 g) flour",
+        "2 eggs, beaten",
+        "Salt",
+        "Oil for frying",
+        "Lemon wedges"
+      ],
+      "steps": [
+        "Salt the fish and leave it for 30 minutes. Pat it dry.",
+        "Dip each piece in flour, then in beaten egg.",
+        "Fry in about ½ inch (1 cm) of oil at 350°F (175°C), 4 to 5 minutes a side, until deep golden.",
+        "Drain on paper.",
+        "Eat it hot, or as the custom was, cold the next day with lemon."
+      ],
+      "photo": null,
+      "en_es": "Pescado frito, para comer frío",
+      "serves_es": "Para 6",
+      "story_es": "Los judíos portugueses de Londres freían pescado en aceite el viernes y lo comían frío en Shabat. Los recetarios ingleses del siglo XVIII lo publicaban como la manera judía de preparar el pescado, y muchos historiadores remontan a esta costumbre del viernes el pescado frito británico.",
+      "ingredients_es": [
+        "900 g de pescado blanco firme, como bacalao, eglefino o platija, en raciones",
+        "1 taza (125 g) de harina",
+        "2 huevos batidos",
+        "Sal",
+        "Aceite para freír",
+        "Gajos de limón"
+      ],
+      "steps_es": [
+        "Sala el pescado y déjalo 30 minutos. Sécalo con papel.",
+        "Pasa cada trozo por harina y luego por huevo batido.",
+        "Fríelo en 1 cm de aceite a 175 °C, de 4 a 5 minutos por lado, hasta que esté bien dorado.",
+        "Escúrrelo sobre papel.",
+        "Cómelo caliente o, como era costumbre, frío al día siguiente con limón."
+      ],
+      "en_lad": "Peshkado frito, para komer friyo",
+      "serves_lad": "Para 6",
+      "story_lad": "Los djudios portugezes de Londra friyian peshkado en azeite el viernes i lo komian friyo en Shabat. Los livros de kuzina inglezes del siglo 18 lo estampavan komo la manera djudia de gizar el peshkado, i munchos istorianos dizen ke el peshkado frito de los inglezes viene de esta uzansa del viernes.",
+      "ingredients_lad": [
+        "900 g de peshkado blanko firme, komo bakalao, eglefino o platija, en pedasos",
+        "1 taza (125 g) de arina",
+        "2 guevos batidos",
+        "Sal",
+        "Azeite para frir",
+        "Pedasos de limon"
+      ],
+      "steps_lad": [
+        "Echa sal al peshkado i deshalo 30 minutos. Sekalo kon papel.",
+        "Pasa kada pedaso por la arina i despues por el guevo batido.",
+        "Friyelo en 1 cm de azeite a 175 °C, de 4 a 5 minutos de kada lado, asta ke este bien dorado.",
+        "Eskurrelo enriva de papel.",
+        "Komelo kayente o, komo era uzansa, friyo el dia sigiente kon limon."
+      ]
     }
   ]
 }

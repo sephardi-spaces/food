@@ -223,7 +223,7 @@ const T = {
     table: "La mesa entera", tableLede: "Todos los platos del almanaque, con el próximo día en que llegan a la mesa. Elige uno para ir a ese día.",
     nextOn: "Próximo", onToday: "En la mesa hoy", photo: "Foto",
     foot: "Son versiones caseras: cada familia los cocina a su manera y los nombres en ladino cambian de una ciudad a otra. Las fotos son de Wikimedia Commons y llevan su crédito. Cuando no hay foto del plato sefardí, el pie indica el pariente cercano que se muestra.",
-    draft: "Prototipo para Sephardi Spaces. Aún no publicado en sepharad.miami.edu.", contentNote: "Las recetas están por ahora en inglés.",
+    draft: "Prototipo para Sephardi Spaces. Aún no publicado en sepharad.miami.edu.", contentNote: "",
     why: { weekday: "Plato de entre semana, por turno", friday: "Viernes: se cocina antes de Shabat", shabat: "Shabat: caliente desde el viernes", holiday: "Elegido por la fiesta" },
     occ: { rosh: "Rosh Hashaná", kippur: "Fin de Yom Kipur", sukkot: "Sucot", hanukkah: "Janucá · día ", tubishvat: "Tu Bishvat · Las Frutas", purim: "Purim", erevpesach: "Noche del Séder", pesach: "Pésaj", mimouna: "Mimuna", shavuot: "Shavuot", tishabeav: "Tishá be-Av", friday: "", shabat: "Shabat" },
     tags: { weekday: "Entre semana", friday: "Viernes", shabat: "Shabat" } },
@@ -233,7 +233,7 @@ const T = {
     table: "La meza entera", tableLede: "Todas las komidas del almanak, kon el dia ke vienen a la meza. Eskoje una para ir a ese dia.",
     nextOn: "La proksima", onToday: "En la meza oy", photo: "Foto",
     foot: "Estas son versiones de kaza: kada famiya las giza a su manera i los nombres en ladino trokan de sivdad en sivdad. Las fotos son de Wikimedia Commons, kon su kredito.",
-    draft: "Prototipo para Sephardi Spaces. Ainda no publikado en sepharad.miami.edu. Teksto en ladino por revizar.", contentNote: "Las notas estan por agora en inglez.",
+    draft: "Prototipo para Sephardi Spaces. Ainda no publikado en sepharad.miami.edu. Teksto en ladino por revizar.", contentNote: "",
     why: { weekday: "Komida de dia de semana, por turno", friday: "Viernes: se giza antes de Shabat", shabat: "Shabat: kayente dezde el viernes", holiday: "Eskojida para la fiesta" },
     occ: { rosh: "Rosh Ashana", kippur: "Kavo de Kipur", sukkot: "Sukot", hanukkah: "Hanuka · dia ", tubishvat: "Las Frutas", purim: "Purim", erevpesach: "Noche del Seder", pesach: "Pesah", mimouna: "Mimuna", shavuot: "Shavuot", tishabeav: "Tisha beAv", friday: "", shabat: "Shabat" },
     tags: { weekday: "Dias de semana", friday: "Viernes", shabat: "Shabat" } }
@@ -318,6 +318,8 @@ function choose(dn) {
 
 /* ---------- data ---------- */
 let D, BY = {}, REG = {}, cur = TODAY, schedule = [];
+/* The text in a chosen language: dishes.json stores "story", "story_es", "story_lad" and so on. */
+const L = (o, k) => (o ? (o[k + "_" + lang] ?? o[k] ?? "") : "");
 function buildSchedule() {
   schedule = [];
   for (let k = 0; k < 760; k++) schedule.push(choose(TODAY + k));
@@ -341,7 +343,7 @@ function fmtShort(dn) {
   return dt.toLocaleDateString(lang === "es" ? "es" : "en", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
 }
 function picture(d, big) {
-  if (d.photo) return `<figure><img src="${esc(d.photo.file)}" alt="${esc(d.photo.caption)}" loading="${big ? "eager" : "lazy"}">${big ? `<figcaption>${esc(d.photo.caption)}. ${t("photo")}: ${esc(d.photo.credit)}, ${esc(d.photo.license)}, <a href="${esc(d.photo.source)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></figcaption>` : ""}</figure>`;
+  if (d.photo) return `<figure><img src="${esc(d.photo.file)}" alt="${esc(L(d.photo, "caption"))}" loading="${big ? "eager" : "lazy"}">${big ? `<figcaption>${esc(L(d.photo, "caption"))}. ${t("photo")}: ${esc(d.photo.credit)}, ${esc(d.photo.license)}, <a href="${esc(d.photo.source)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></figcaption>` : ""}</figure>`;
   return `<div class="plate" role="img" aria-label="${esc(d.name)}"><span>${esc(d.name)}</span></div>`;
 }
 function occLabel(c) {
@@ -363,13 +365,13 @@ function renderLeaf() {
   html += `<div class="dish"><div class="dish-head"><div>
       <p class="kicker">${cur === TODAY ? t("kicker") : t("kickerOther")}</p>
       <h2 class="dname">${esc(d.name)}</h2>
-      <p class="den">${esc(d.en)}</p>
+      <p class="den">${esc(L(d, "en"))}</p>
       <ul class="places" aria-label="${t("atlas")}">${d.places.map(([n, id]) => `<li><a href="${siteUrl("atlas")}#place-${id}" target="_top">${esc(n)} →</a></li>`).join("")}</ul>
-      <p class="story">${esc(d.story)}</p>
+      <p class="story">${esc(L(d, "story"))}</p>
     </div>${picture(d, true)}</div>
     <div class="recipe">
-      <div><h3>${t("ingredients")} <small>${esc(d.serves)}</small></h3><ul class="ing">${d.ingredients.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
-      <div><h3>${t("steps")}</h3><ol class="steps">${d.steps.map(x => `<li><span>${esc(x)}</span></li>`).join("")}</ol></div>
+      <div><h3>${t("ingredients")} <small>${esc(L(d, "serves"))}</small></h3><ul class="ing">${L(d, "ingredients").map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div><h3>${t("steps")}</h3><ol class="steps">${L(d, "steps").map(x => `<li><span>${esc(x)}</span></li>`).join("")}</ol></div>
     </div>
     <div class="links">${d.music ? `<a class="chip" href="${siteUrl("music")}#${esc(d.music)}" target="_top">♪ ${t("hear")} →</a>` : ""}</div>
     ${t("contentNote") ? `<p class="note-en">${esc(t("contentNote"))}</p>` : ""}
@@ -383,12 +385,12 @@ function renderTable() {
   const todayDish = schedule[0].dish;
   $("regions").innerHTML = D.regions.map(r => {
     const ds = D.dishes.filter(d => d.region === r.id);
-    return `<section class="region"><div class="region-h"><b>${esc(r.name)}</b><span>${esc(r.blurb)}</span></div><div class="tiles">` +
+    return `<section class="region"><div class="region-h"><b>${esc(L(r, "name"))}</b><span>${esc(L(r, "blurb"))}</span></div><div class="tiles">` +
       ds.map(d => {
         const nd = nextDate(d.id), tags = tagsFor(d.id).map(k => (T[lang].tags[k] || T[lang].occ[k] || "").replace(/ · .*$/, "")).filter(Boolean);
         const when = d.id === todayDish ? `<b>${t("onToday")}</b>` : (nd !== null ? `${t("nextOn")}: ${esc(fmtShort(nd))}` : "");
         return `<button type="button" class="tile" data-id="${d.id}"><div class="th">${picture(d, false)}</div><div class="tb">
-          <span class="tn">${esc(d.name)}</span><span class="te">${esc(d.en)}</span>
+          <span class="tn">${esc(d.name)}</span><span class="te">${esc(L(d, "en"))}</span>
           <span class="tw">${esc(tags.join(" · "))}${tags.length && when ? "<br>" : ""}${when}</span></div></button>`;
       }).join("") + `</div></section>`;
   }).join("");
