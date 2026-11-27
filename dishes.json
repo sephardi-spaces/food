@@ -1,0 +1,177 @@
+{
+  "regions": [
+    { "id": "east", "name": "Ottoman East and the Balkans", "blurb": "Istanbul, Izmir, Edirne, Rhodes, Salonica, Sarajevo" },
+    { "id": "west", "name": "Spanish and Portuguese", "blurb": "Amsterdam, London, Curaçao, New York" },
+    { "id": "maghreb", "name": "Morocco", "blurb": "Fez, Meknes, Tétouan, Tangier, Casablanca" }
+  ],
+  "dishes": [
+    {
+      "id": "almodrote", "name": "Almodrote de berendjena", "en": "Eggplant and cheese bake", "region": "east",
+      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Serves 6", "music": "istanbul",
+      "story": "In old Spanish, an almodrote was a sauce of oil, garlic and cheese. The Sephardim kept the word and gave it to their favourite way of baking eggplant. Eggplant was so central to Ottoman Sephardi kitchens that a whole song, \"Los guisados de la berenjena,\" lists the ways to cook it.",
+      "ingredients": ["3 large eggplants, about 3 lb (1.4 kg)", "1 cup (120 g) grated kashkaval or Gruyère", "1 cup (150 g) crumbled feta", "3 eggs", "1 slice white bread, soaked in water and squeezed dry", "3 tbsp olive oil", "Salt"],
+      "steps": ["Roast the eggplants whole at 450°F (230°C) for about 40 minutes, or char them over a gas flame, until they collapse.", "When they are cool enough to handle, peel them and let the flesh drain in a colander for 15 minutes. Mash it with a fork.", "Mix in the eggs, the bread, most of both cheeses and 2 tablespoons of the oil. Salt lightly, since the cheese is salty.", "Spread in an oiled baking dish, scatter the rest of the cheese on top and drizzle with the remaining oil.", "Bake at 375°F (190°C) for 40 to 45 minutes, until set and golden. Serve warm or at room temperature."],
+      "photo": null
+    },
+    {
+      "id": "fijones", "name": "Fijones kon karne", "en": "White beans with meat", "region": "east",
+      "places": [["Salonica", 5], ["Istanbul", 18], ["Sarajevo", 106]], "serves": "Serves 6",
+      "story": "Beans stewed with a little meat and tomato, served over plain rice, were everyday food in Ottoman Sephardi homes, rich and poor alike. Left without the meat, the same pot becomes a dish for a dairy meal.",
+      "ingredients": ["1 lb (450 g) dried white beans, soaked overnight", "1 lb (450 g) beef chuck, cut in chunks (optional)", "1 large onion, chopped", "3 tbsp olive oil", "2 tbsp tomato paste", "1 tsp sweet paprika", "Salt and pepper", "Cooked white rice, to serve"],
+      "steps": ["Brown the meat in the oil in a heavy pot. Add the onion and cook until soft.", "Stir in the tomato paste and paprika and cook for a minute.", "Add the drained beans and enough water to cover them by 2 inches (5 cm).", "Simmer, covered, for 1½ to 2 hours, until the beans are creamy. Add salt only at the end.", "Serve over white rice."],
+      "photo": { "file": "img/fijones.jpg", "caption": "Kuru fasulye, the Turkish version of the same dish", "credit": "Miansari66", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Kuru_Fasulye..JPG" }
+    },
+    {
+      "id": "keftikas", "name": "Keftikas de prasa", "en": "Leek patties", "region": "east",
+      "places": [["Istanbul", 18], ["Rhodes", 118], ["Salonica", 5]], "serves": "Makes about 16", "music": "amsterdam",
+      "story": "At the Rosh Hashanah table, Sephardim say a short blessing over a series of foods before the meal. The leek is one of them: its Hebrew name, karti, sounds like the word for \"may they be cut off,\" said of the year's enemies. These patties are the most loved way to serve it.",
+      "ingredients": ["2 lb (900 g) leeks", "1 medium potato, boiled and mashed", "2 eggs", "½ cup (60 g) breadcrumbs or matzah meal", "Salt and pepper", "Oil for frying", "Lemon wedges"],
+      "steps": ["Trim the leeks, slice them, and wash them well to remove grit.", "Boil for about 20 minutes, until very soft. Drain, cool, and squeeze out as much water as you can. Chop finely.", "Mix with the potato, eggs, crumbs, salt and pepper.", "Shape into small flat patties and fry in ½ inch (1 cm) of hot oil, about 3 minutes a side, until golden.", "Drain on paper and serve with lemon."],
+      "photo": { "file": "img/keftikas.jpg", "caption": "Keftikas de prasa", "credit": "assayas (Hebrew Wikipedia)", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Fritas_de_prasa_ready_a.jpg" }
+    },
+    {
+      "id": "fritada", "name": "Fritada de espinaka", "en": "Spinach and cheese bake", "region": "east",
+      "places": [["Salonica", 5], ["Izmir", 38], ["Rhodes", 118]], "serves": "Serves 6",
+      "story": "A fritada is a thick baked omelet full of vegetables. Every Ottoman Sephardi kitchen had its own, made with spinach, leeks, eggplant or zucchini, cut in squares and eaten warm or cold.",
+      "ingredients": ["1½ lb (700 g) fresh spinach, or 20 oz (560 g) frozen, thawed", "1 cup (150 g) crumbled feta", "½ cup (50 g) grated kashkaval or Parmesan", "4 eggs", "3 tbsp olive oil", "Salt"],
+      "steps": ["Wilt fresh spinach in a dry pot. Squeeze the spinach (fresh or frozen) very dry and chop it.", "Beat the eggs, then mix in the cheeses and spinach. Add salt with care.", "Put the oil in a baking dish and heat it in the oven at 375°F (190°C) for 5 minutes.", "Pour in the mixture and bake for 35 to 40 minutes, until puffed and browned.", "Cut in squares. It is good warm or cold."],
+      "photo": null
+    },
+    {
+      "id": "borekas", "name": "Borekas de kezo", "en": "Cheese turnovers", "region": "east",
+      "places": [["Istanbul", 18], ["Izmir", 38], ["Sarajevo", 106]], "serves": "Makes about 24",
+      "story": "Borekas take their name from the Turkish börek. In Ladino homes they were the pastry of Friday and of Shabbat morning, half-moons sealed with a hand-pinched edge.",
+      "ingredients": ["Dough: 3 cups (375 g) flour, ½ cup (120 ml) oil, ½ cup (120 ml) warm water, 1 tsp salt", "Filling: 1 cup (150 g) crumbled feta, ½ cup (50 g) grated kashkaval or Parmesan, 1 egg", "Topping: 1 egg yolk and sesame seeds"],
+      "steps": ["Mix the dough ingredients into a soft, smooth dough. Let it rest for 15 minutes.", "Mix the filling.", "Roll walnut-sized balls of dough into 3½-inch (9 cm) rounds. Put a spoonful of filling in the middle and fold into half-moons.", "Seal the edges by pinching and folding them over, or press with a fork.", "Brush with egg yolk, sprinkle with sesame, and bake at 375°F (190°C) for 25 to 30 minutes, until golden."],
+      "photo": { "file": "img/borekas.jpg", "caption": "Cheese and potato borekas", "credit": "Shlomif (English Wikipedia)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Bourekas.jpg" }
+    },
+    {
+      "id": "agristada", "name": "Peshkado kon agristada", "en": "Fish in egg-lemon sauce", "region": "east",
+      "places": [["Salonica", 5], ["Rhodes", 118], ["Istanbul", 18]], "serves": "Serves 4",
+      "story": "Agristada is the Sephardi egg-lemon sauce, a cousin of Greek avgolemono. Because it uses no butter or milk, it can be served with fish, meat or vegetables. Many families served it with fish on Friday night.",
+      "ingredients": ["1½ lb (700 g) white fish fillets, such as cod or sea bass", "2 eggs", "Juice of 2 lemons", "1 cup (240 ml) fish or vegetable broth", "1 tbsp flour", "Salt", "Chopped parsley"],
+      "steps": ["Poach the fish gently in salted water or broth for 8 to 10 minutes. Lift it onto a platter and keep 1 cup of the liquid.", "Whisk the eggs, lemon juice and flour until smooth.", "Slowly whisk in the warm cooking liquid.", "Stir over low heat until the sauce thickens. Do not let it boil, or it will curdle.", "Pour over the fish and scatter with parsley. Serve warm or cold."],
+      "photo": { "file": "img/agristada.jpg", "caption": "Agristada, as made in the Balkans", "credit": "assayas (Hebrew Wikipedia)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Agristada.jpg" }
+    },
+    {
+      "id": "yaprakes", "name": "Yaprakes de oja", "en": "Stuffed vine leaves", "region": "east",
+      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Makes about 30",
+      "story": "Stuffed foods, rolled in a leaf or packed into a hollowed vegetable, belong to Sukkot, the harvest festival, when a full table is a sign of plenty. Yaprak is the Turkish word for leaf, and oja is the Ladino one.",
+      "ingredients": ["1 jar (16 oz / 450 g) vine leaves, rinsed", "1 lb (450 g) ground beef", "½ cup (100 g) short-grain rice", "1 onion, grated", "2 tbsp chopped parsley", "Salt and pepper", "Juice of 1 lemon", "2 tbsp olive oil"],
+      "steps": ["Mix the meat, rice, onion, parsley, salt and pepper.", "Lay a leaf shiny side down. Put a tablespoon of filling near the stem end, fold in the sides and roll up firmly.", "Line a pot with torn leaves and pack the rolls in tightly, seam side down.", "Add the oil, lemon juice and water almost to cover. Weigh the rolls down with a small plate.", "Simmer, covered, for about 1 hour, until the rice is tender."],
+      "photo": { "file": "img/yaprakes.jpg", "caption": "Stuffed vine leaves with meat, Turkey", "credit": "E4024", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Etli_yaprak_sarma_in_Turkey.jpg" }
+    },
+    {
+      "id": "rodanchas", "name": "Rodanchas de kalavasa", "en": "Pumpkin pastry coils", "region": "east",
+      "places": [["Salonica", 5], ["Rhodes", 118]], "serves": "Makes about 12", "music": "amsterdam",
+      "story": "Little roses of filo dough filled with pumpkin, from Salonica. Pumpkin is one of the blessed foods of Rosh Hashanah, and Greek Sephardi families also bake rodanchas for Sukkot.",
+      "ingredients": ["2 cups (450 g) pumpkin purée, cooked and well drained", "⅓ cup (65 g) sugar", "½ cup (60 g) chopped walnuts", "1 tsp cinnamon", "12 sheets filo dough", "4 tbsp (60 ml) oil or melted butter"],
+      "steps": ["Cook the pumpkin purée with the sugar in a pan until thick. Stir in the walnuts and cinnamon and let it cool.", "Brush one filo sheet with oil, fold it in half lengthwise, and brush again.", "Spread a line of filling along one long edge and roll it into a thin rope.", "Coil the rope loosely into a spiral, like a rose, and set it on a baking sheet.", "Brush the tops with oil and bake at 350°F (175°C) for 25 to 30 minutes, until crisp."],
+      "photo": null
+    },
+    {
+      "id": "pepitada", "name": "Pepitada", "en": "Melon-seed milk", "region": "east",
+      "places": [["Salonica", 5], ["Istanbul", 18], ["Sofia", 104]], "serves": "Makes about 4 glasses", "music": "larissa",
+      "story": "Sephardim in Greece, Turkey and Bulgaria break the Yom Kippur fast with this sweet, milky drink. Families save and dry the seeds of the summer's melons for it. The name comes from pepita, a seed.",
+      "ingredients": ["1 cup (about 120 g) dried cantaloupe seeds", "4 cups (1 liter) water", "Sugar to taste", "A few drops of rose water or vanilla (optional)"],
+      "steps": ["Toast the dried seeds in a dry pan over low heat for a few minutes, without letting them brown.", "Grind them finely and tie them in a cloth bag or cheesecloth.", "Soak the bag in the water for several hours, squeezing it from time to time, until the water is white and milky.", "Squeeze the bag dry and discard the seeds.", "Sweeten, add rose water if you like, and chill."],
+      "photo": null
+    },
+    {
+      "id": "bimuelos", "name": "Bimuelos", "en": "Hanukkah fritters in syrup", "region": "east",
+      "places": [["Istanbul", 18], ["Izmir", 38], ["Salonica", 5]], "serves": "Makes about 30",
+      "story": "Fried in oil in memory of the oil that lasted eight days, bimuelos are the Hanukkah sweet from Izmir to Salonica. The word is the Ladino form of the Spanish buñuelo.",
+      "ingredients": ["1 packet (2¼ tsp) dry yeast", "1¼ cups (300 ml) warm water", "1 tsp sugar", "2 cups (250 g) flour", "½ tsp salt", "Oil for frying", "Syrup: 1 cup (200 g) sugar, ½ cup (120 ml) water, ½ cup (170 g) honey, 1 tsp lemon juice", "Cinnamon"],
+      "steps": ["Mix the yeast, sugar and warm water and leave for 5 minutes.", "Beat in the flour and salt to a sticky batter. Cover and let it rise for about an hour, until bubbly.", "Boil the syrup ingredients for 5 minutes and keep warm.", "Heat 2 inches (5 cm) of oil to 360°F (180°C). Drop in spoonfuls of batter, dipping the spoon in water each time, and fry until golden all over.", "Drain, dip in the warm syrup, and dust with cinnamon."],
+      "photo": { "file": "img/bimuelos.jpg", "caption": "Lokma at the Galata Bridge, Istanbul: the Turkish fritter closest to bimuelos", "credit": "Benreis", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Lokma_Galata_Bridge.JPG" }
+    },
+    {
+      "id": "bimbriyo", "name": "Dulse de bimbriyo", "en": "Quince paste", "region": "east",
+      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Makes one 8-inch (20 cm) slab",
+      "story": "Sephardi hostesses kept sweet preserves on hand to offer guests with a glass of water. Quince paste, membrillo in Spanish and bimbriyo in Ladino, is the oldest of them and a fruit for Tu BiShvat, the new year of the trees.",
+      "ingredients": ["3 lb (1.4 kg) quinces", "About 4 cups (800 g) sugar", "Juice of 1 lemon"],
+      "steps": ["Wash the quinces and simmer them whole in water for 40 minutes, until soft.", "Peel and core them and purée the flesh. Weigh it and add the same weight of sugar.", "Cook with the lemon juice over low heat, stirring often, for 1 to 1½ hours, until deep red and so thick that a spoon leaves a trail.", "Spread in a lined pan and let it set for a day or two.", "Cut in squares or diamonds."],
+      "photo": { "file": "img/bimbriyo.jpg", "caption": "Quince paste (dulce de membrillo)", "credit": "Javier Lastras", "license": "CC BY 2.0", "source": "https://commons.wikimedia.org/wiki/File:Dulce_de_Membrillo.jpg" }
+    },
+    {
+      "id": "fazuelos", "name": "Fazuelos", "en": "Purim pastry spirals", "region": "east",
+      "places": [["Istanbul", 18], ["Izmir", 38], ["Tétouan", 53]], "serves": "Makes about 20",
+      "story": "Thin ribbons of dough, rolled into spirals on a fork as they fry, then soaked in honey syrup. They go back to medieval Spain and were already printed in a Spanish cookbook of 1599. Sephardim eat them at Purim, from Turkey to Morocco.",
+      "ingredients": ["2 eggs", "1 tbsp oil", "Pinch of salt", "About 1¼ cups (160 g) flour", "Oil for frying", "Syrup: 1 cup (200 g) sugar, ½ cup (120 ml) water, 2 tbsp honey, 1 tsp lemon juice", "Chopped walnuts and cinnamon"],
+      "steps": ["Beat the eggs, oil and salt, then work in enough flour for a firm, smooth dough. Rest it for 30 minutes.", "Roll the dough out paper-thin and cut it into strips about 1½ inches (4 cm) wide.", "Heat 2 inches (5 cm) of oil. Dip the end of a strip, catch it with a fork, and turn the fork so the strip winds into a spiral as it fries.", "Fry until pale gold and drain.", "Boil the syrup for 5 minutes, drizzle it over, and sprinkle with walnuts and cinnamon."],
+      "photo": { "file": "img/fazuelos.jpg", "caption": "Fazuelos", "credit": "Peteravivangel", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Fazuelos_sephradic.jpg" }
+    },
+    {
+      "id": "haroset", "name": "Haroset", "en": "Passover date and fruit paste", "region": "east",
+      "places": [["Izmir", 38], ["Istanbul", 18], ["Rhodes", 118]], "serves": "Makes about 2 cups", "music": "morocco",
+      "story": "On the Seder plate, haroset stands for the mortar the Israelites made as slaves in Egypt. Ashkenazim make it with apples, while Sephardim cook dates and raisins into a dark, sticky paste.",
+      "ingredients": ["1 cup (150 g) pitted dates", "½ cup (75 g) raisins", "1 apple, peeled and grated", "Juice and grated zest of 1 orange", "½ cup (60 g) chopped walnuts", "½ cup (120 ml) sweet red wine", "½ tsp cinnamon"],
+      "steps": ["Put the dates, raisins, apple, orange juice and zest in a pan with water just to cover.", "Simmer for about 20 minutes, until everything is soft.", "Mash or blend into a thick paste.", "Stir in the wine, walnuts and cinnamon, and cook for a few more minutes if it is too loose.", "Cool before serving."],
+      "photo": { "file": "img/haroset.jpg", "caption": "Two kinds of haroset with matzah", "credit": "Newmila", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Matzah_and_haroset.jpg" }
+    },
+    {
+      "id": "mina", "name": "Mina de espinaka", "en": "Passover matzah pie", "region": "east",
+      "places": [["Istanbul", 18], ["Izmir", 38], ["Rhodes", 118]], "serves": "Serves 8",
+      "story": "During Passover, when there is no bread or pastry, Sephardim soften sheets of matzah and layer them like dough around a filling of spinach and cheese, or of meat.",
+      "ingredients": ["4 to 5 sheets matzah", "1½ lb (700 g) spinach, cooked, squeezed dry and chopped", "1 cup (150 g) crumbled feta", "1 cup (225 g) cottage or farmer cheese", "4 eggs", "2 tbsp olive oil", "Salt"],
+      "steps": ["Dip the matzah sheets in warm water for a few seconds, then lay them between towels until soft.", "Mix the spinach, cheeses and 3 of the eggs.", "Line an oiled baking dish with half the matzah, spread the filling, and cover with the rest.", "Beat the last egg with the oil and brush it over the top.", "Bake at 350°F (175°C) for 40 to 45 minutes, until golden."],
+      "photo": null
+    },
+    {
+      "id": "sutlach", "name": "Sutlach", "en": "Rice-flour milk pudding", "region": "east",
+      "places": [["Istanbul", 18], ["Izmir", 38], ["Salonica", 5]], "serves": "Serves 6",
+      "story": "On Shavuot, the holiday of the Torah, Sephardim eat dairy dishes. Sutlach, from the Turkish sütlaç, is the classic one: a smooth milk pudding dusted with cinnamon, often with a letter or a pattern drawn on top.",
+      "ingredients": ["4 cups (1 liter) whole milk", "⅓ cup (50 g) rice flour", "½ cup (100 g) sugar", "1 tsp rose water or vanilla (optional)", "Cinnamon"],
+      "steps": ["Whisk the rice flour into 1 cup of cold milk until smooth.", "Heat the rest of the milk with the sugar until it steams.", "Whisk in the rice-flour mixture and stir constantly over low heat for 15 to 20 minutes, until it coats the spoon thickly.", "Stir in the rose water and pour into bowls.", "Chill, then dust with cinnamon."],
+      "photo": { "file": "img/sutlach.jpg", "caption": "Sütlaç, the Turkish milk pudding", "credit": "E4024", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_(Turkish_rice_pudding).jpeg" }
+    },
+    {
+      "id": "lentejas", "name": "Lentejas kon arroz", "en": "Lentils with rice", "region": "east",
+      "places": [["Salonica", 5], ["Istanbul", 18], ["Jerusalem", 21]], "serves": "Serves 4",
+      "story": "Lentils are round, with no opening, like grief that has no words. Before the fast of Tisha B'Av, which mourns the destruction of the Temple, many Sephardi families eat a plain meal of lentils, rice and a hard-boiled egg.",
+      "ingredients": ["1 cup (200 g) brown lentils", "1 cup (200 g) long-grain rice", "2 large onions, sliced", "4 tbsp olive oil", "1 tsp cumin (optional)", "Salt and pepper"],
+      "steps": ["Simmer the lentils in plenty of water for 15 minutes, until nearly tender. Drain and keep the liquid.", "Fry the onions slowly in the oil until deep brown. Set half aside.", "Add the rice, lentils, cumin, salt and 2 cups (480 ml) of the lentil liquid to the pot.", "Cover and cook on low heat for 18 to 20 minutes, until the rice is done.", "Serve topped with the reserved onions."],
+      "photo": { "file": "img/lentejas.jpg", "caption": "Lentils and rice, Syrian style", "credit": "Bazel", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg" }
+    },
+    {
+      "id": "haminados", "name": "Guevos haminados", "en": "Slow-cooked brown eggs", "region": "east",
+      "places": [["Salonica", 5], ["Istanbul", 18], ["Sarajevo", 106]], "serves": "Makes 12",
+      "story": "Haminados comes from hamin, the warm pot left in the oven from Friday to Saturday, when Jewish law forbids lighting a fire. The eggs cook all night beside it and come out chestnut brown and creamy.",
+      "ingredients": ["12 eggs", "The dry skins of 8 to 10 yellow onions", "2 tbsp used coffee grounds (optional)", "2 tbsp olive oil", "1 tsp salt"],
+      "steps": ["Put half the onion skins in a pot, lay the eggs on top, and cover with the rest.", "Add the coffee grounds, oil, salt and water to cover.", "Bring to a boil, then turn the heat as low as it will go, or move the pot to a 200°F (95°C) oven.", "Cook for at least 6 hours, or overnight. Add water if needed.", "Serve whole with the Shabbat meal, or cut open beside borekas."],
+      "photo": { "file": "img/haminados.jpg", "caption": "Guevos haminados, whole and halved", "credit": "Ll1324", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Huevos_Haminados_shelled_and_unshelled.jpg" }
+    },
+    {
+      "id": "dafina", "name": "Dafina", "en": "Moroccan Shabbat stew", "region": "maghreb",
+      "places": [["Fez", 51], ["Meknes", 61], ["Casablanca", 62], ["Tétouan", 53]], "serves": "Serves 8",
+      "story": "The name comes from an Arabic word for something buried or covered: the pot is sealed before Shabbat and left to cook until Saturday lunch. In Spain the same pot was called adafina, and Inquisition records cite cooking it as evidence that a converso still lived as a Jew.",
+      "ingredients": ["2 lb (900 g) beef brisket or chuck, in large pieces", "1 cup (200 g) chickpeas, soaked overnight", "1 cup (180 g) wheat berries, tied loosely in cheesecloth", "6 small potatoes, peeled", "6 eggs in their shells", "1 head of garlic, whole", "6 pitted dates", "2 tbsp honey", "2 tsp sweet paprika, 1 tsp turmeric, ½ tsp cinnamon", "3 tbsp oil", "Salt and pepper"],
+      "steps": ["Put the oil, garlic and chickpeas in a large heavy pot. Add the meat, potatoes, dates and the wheat bundle.", "Sprinkle with the spices, honey, salt and pepper, and tuck the eggs in between.", "Add water to cover and bring to a boil on Friday afternoon.", "Cover tightly and move to a 200°F (95°C) oven.", "Leave until Saturday lunch, 14 to 18 hours. Serve each part on its own platter: meat, potatoes, eggs, wheat and chickpeas."],
+      "photo": { "file": "img/dafina.jpg", "caption": "Chamin, as the Shabbat stew is called in Israel", "credit": "AlexMilkis (English Wikipedia)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Chamin.jpg" }
+    },
+    {
+      "id": "mufleta", "name": "Mufleta", "en": "Mimouna crepes with butter and honey", "region": "maghreb",
+      "places": [["Fez", 51], ["Casablanca", 62], ["Marrakech", 284]], "serves": "Makes about 20",
+      "story": "On the night Passover ends, Moroccan Jews open their homes for the Mimouna. Neighbors pass from house to house, and the first leavened food after the holiday is a stack of thin, warm mufletas with butter and honey.",
+      "ingredients": ["4 cups (500 g) flour", "1 tsp salt", "1½ cups (360 ml) warm water", "About ½ cup (120 ml) oil, for your hands and the work surface", "Butter and honey, to serve"],
+      "steps": ["Knead the flour, salt and water into a soft dough for 5 minutes. Rest it for 15 minutes.", "Oil your hands and divide the dough into about 20 small balls. Let them sit in a little oil for 15 minutes.", "On an oiled counter, press and stretch each ball with your fingers until it is almost transparent.", "Cook one on a dry pan over medium heat for 30 seconds and flip. Lay the next raw one on top, flip the stack, and keep adding, so the stack grows.", "Serve warm with butter and honey."],
+      "photo": { "file": "img/mufleta.jpg", "caption": "Mufleta for the Mimouna", "credit": "Gilabrand", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Mufletta.JPG" }
+    },
+    {
+      "id": "pandespanya", "name": "Pan d'Espanya", "en": "Sponge cake", "region": "west",
+      "places": [["Amsterdam", 30], ["London", 60], ["Willemstad", 31], ["New York", 6]], "serves": "Serves 10",
+      "story": "\"Bread of Spain\" is the sponge cake the Portuguese Jews carried to Amsterdam, London and the Caribbean. It has no butter or milk, so it can follow a meat meal. Made with potato starch instead of flour, it became the Passover cake of Spanish and Portuguese families on both sides of the Atlantic.",
+      "ingredients": ["6 eggs, separated", "1 cup (200 g) sugar", "Grated zest of 1 orange or lemon", "1 cup (125 g) flour, or for Passover ½ cup (60 g) potato starch and ½ cup (65 g) matzah cake meal", "Pinch of salt"],
+      "steps": ["Heat the oven to 350°F (175°C).", "Beat the yolks with half the sugar until thick and pale. Add the zest.", "Beat the whites with the salt until foamy, then add the rest of the sugar and beat until stiff.", "Fold the whites and the sifted flour into the yolks in three turns, gently.", "Bake in an ungreased tube pan for 45 to 50 minutes. Turn it upside down to cool before unmolding."],
+      "photo": { "file": "img/pandespanya.jpg", "caption": "Pão-de-ló de Ovar, the Portuguese sponge cake of the same family", "credit": "Adriao", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:P%C3%A3o-de-l%C3%B3_de_Ovar.jpg" }
+    },
+    {
+      "id": "peshkadofrito", "name": "Peshkado frito", "en": "Fried fish, eaten cold", "region": "west",
+      "places": [["London", 60], ["Amsterdam", 30]], "serves": "Serves 6",
+      "story": "The Portuguese Jews of London fried fish in oil on Friday and ate it cold on Shabbat. English cookbooks of the 1700s printed it as the Jews' way with fish, and many historians trace Britain's fried fish back to this Friday custom.",
+      "ingredients": ["2 lb (900 g) firm white fish, such as cod, haddock or plaice, in portions", "1 cup (125 g) flour", "2 eggs, beaten", "Salt", "Oil for frying", "Lemon wedges"],
+      "steps": ["Salt the fish and leave it for 30 minutes. Pat it dry.", "Dip each piece in flour, then in beaten egg.", "Fry in about ½ inch (1 cm) of oil at 350°F (175°C), 4 to 5 minutes a side, until deep golden.", "Drain on paper.", "Eat it hot, or as the custom was, cold the next day with lemon."],
+      "photo": null
+    }
+  ]
+}

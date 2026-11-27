@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Meza de Oy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=Frank+Ruhl+Libre:wght@500&display=swap">
+<style>
+/* Layout: a tear-off almanac leaf printed in two inks (black and almanac red). The date stub sits left, the dish
+   of the day fills the rest; under the leaf, the whole table of dishes with the next date each one is served. */
+:root {
+  --bg: #e9ebe7;
+  --leaf: #fbfbf9;
+  --ink: #17191c;
+  --ink-2: #3c4046;
+  --muted: #6b7077;
+  --line: #d6d9d3;
+  --red: #c4231c;
+  --red-wash: rgba(196, 35, 28, .08);
+  --plate-ink: #fbfbf9;
+
+  --f-display: "Big Shoulders Display", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --f-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --f-hebrew: "Frank Ruhl Libre", "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1113; --leaf: #181b1e; --ink: #e8eaec; --ink-2: #c3c8ce; --muted: #8e959c; --line: #2b3035;
+    --red: #ff6352; --red-wash: rgba(255, 99, 82, .1); --plate-ink: #181b1e;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1113; --leaf: #181b1e; --ink: #e8eaec; --ink-2: #c3c8ce; --muted: #8e959c; --line: #2b3035;
+  --red: #ff6352; --red-wash: rgba(255, 99, 82, .1); --plate-ink: #181b1e;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; } img { max-width: 100%; } [hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.55; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: inherit; text-decoration-color: var(--red); text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+/* masthead */
+.top { padding-block: 28px 18px; }
+.top-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.eyebrow { font-family: var(--f-mono); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.langs { display: flex; gap: 2px; border: 1px solid var(--line); border-radius: 999px; padding: 2px; }
+.langs button { border: 0; background: none; padding: 3px 11px; border-radius: 999px; font-family: var(--f-mono); font-size: .72rem; letter-spacing: .08em; cursor: pointer; color: var(--muted); }
+.langs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+h1 { font-family: var(--f-display); font-weight: 900; font-size: clamp(3rem, 9vw, 6.4rem); line-height: .86; text-transform: uppercase; margin: 14px 0 12px; letter-spacing: .005em; }
+h1 em { font-style: normal; color: var(--red); }
+.lede { max-width: 62ch; margin: 0; color: var(--ink-2); font-size: 1.06rem; }
+
+/* navigation */
+.nav { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding-block: 18px 12px; }
+.nav-btns { display: flex; gap: 6px; }
+.nbtn { white-space: nowrap; border: 1px solid var(--ink); background: var(--leaf); border-radius: 999px; padding: 7px 15px; cursor: pointer; font-family: var(--f-mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; }
+.nbtn:hover { background: var(--ink); color: var(--leaf); }
+.nbtn[aria-current="date"] { background: var(--red); border-color: var(--red); color: var(--plate-ink); }
+.why { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .06em; color: var(--muted); }
+
+/* the leaf */
+.pad { position: relative; }
+.leaf {
+  position: relative; background: var(--leaf); border: 1px solid var(--line); border-radius: 4px 4px 6px 6px;
+  display: grid; grid-template-columns: 250px minmax(0, 1fr);
+  box-shadow: 0 3px 0 -1px var(--leaf), 0 3px 0 0 var(--line), 0 7px 0 -2px var(--leaf), 0 7px 0 -1px var(--line), 0 18px 30px -18px rgba(0,0,0,.35);
+}
+.leaf::before { /* perforated top edge where the leaf was bound */
+  content: ""; position: absolute; left: 14px; right: 14px; top: 10px; height: 6px;
+  background: radial-gradient(circle, var(--bg) 2.4px, transparent 2.8px) 0 0 / 14px 6px repeat-x; opacity: .9;
+}
+.stub { border-right: 2px dashed var(--line); padding: 34px 22px 24px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.wd { font-family: var(--f-display); font-weight: 800; font-size: 1.9rem; line-height: 1; text-transform: uppercase; letter-spacing: .05em; }
+.wd.red { color: var(--red); }
+.wd-sub { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.daynum { font-family: var(--f-display); font-weight: 900; font-size: 8.4rem; line-height: .82; color: var(--red); margin-top: 10px; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.month { font-family: var(--f-display); font-weight: 600; font-size: 1.45rem; text-transform: uppercase; letter-spacing: .06em; }
+.heb { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+.heb-he { font-family: var(--f-hebrew); font-size: 1.35rem; line-height: 1.3; direction: rtl; text-align: left; unicode-bidi: plaintext; }
+.heb-en { font-family: var(--f-mono); font-size: .74rem; letter-spacing: .04em; color: var(--ink-2); }
+.occ { margin-top: 14px; display: inline-block; align-self: flex-start; background: var(--red); color: var(--plate-ink); font-family: var(--f-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; padding: 4px 9px; border-radius: 2px; }
+.occ:empty { display: none; }
+
+.dish { padding: 34px clamp(18px, 3vw, 34px) 28px; min-width: 0; }
+.dish-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.kicker { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin: 0; }
+.dname { font-family: var(--f-display); font-weight: 900; font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: .9; text-transform: uppercase; margin: 8px 0 6px; text-wrap: balance; }
+.den { font-style: italic; font-size: 1.15rem; color: var(--ink-2); margin: 0 0 12px; }
+.places { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding: 0; list-style: none; }
+.places a { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .04em; text-decoration: none; }
+.places a:hover { border-color: var(--red); }
+.story { margin: 0; max-width: 60ch; }
+figure { margin: 0; min-width: 0; }
+figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; filter: saturate(.92) contrast(1.02); }
+figcaption { font-family: var(--f-mono); font-size: .66rem; letter-spacing: .02em; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+.plate { width: 100%; max-width: 100%; aspect-ratio: 4 / 3; border-radius: 3px; background: var(--red); color: var(--plate-ink); display: flex; align-items: flex-end; padding: 16px; position: relative; overflow: hidden; }
+.plate::before { content: ""; position: absolute; inset: 0; opacity: .18;
+  background: radial-gradient(circle at 50% 50%, transparent 0 9px, var(--plate-ink) 9px 10px, transparent 10px) 0 0 / 28px 28px,
+              radial-gradient(circle, var(--plate-ink) 1.3px, transparent 1.6px) 14px 14px / 28px 28px; }
+.plate span { position: relative; font-family: var(--f-display); font-weight: 900; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: .9; text-transform: uppercase; }
+
+.recipe { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); gap: 26px; margin-top: 26px; padding-top: 18px; border-top: 2px solid var(--ink); }
+.recipe h3 { font-family: var(--f-display); font-weight: 800; font-size: 1.15rem; text-transform: uppercase; letter-spacing: .07em; margin: 0 0 8px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.recipe h3 small { font-family: var(--f-mono); font-weight: 400; font-size: .68rem; letter-spacing: .04em; color: var(--muted); text-transform: none; }
+.ing { list-style: none; margin: 0; padding: 0; }
+.ing li { padding: 5px 0; border-bottom: 1px dotted var(--line); font-size: .96rem; }
+.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 2rem 1fr; gap: 6px; padding: 4px 0 8px; font-size: .98rem; }
+.steps li::before { content: counter(s); font-family: var(--f-display); font-weight: 800; font-size: 1.4rem; line-height: 1.05; color: var(--red); }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.chip { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--red); color: var(--red); background: var(--red-wash); border-radius: 999px; padding: 6px 13px; font-family: var(--f-mono); font-size: .72rem; letter-spacing: .04em; text-decoration: none; }
+.chip:hover { background: var(--red); color: var(--plate-ink); }
+.note-en { font-family: var(--f-mono); font-size: .68rem; color: var(--muted); margin: 14px 0 0; }
+
+/* the whole table */
+.table { padding-block: 40px 10px; }
+.table h2 { font-family: var(--f-display); font-weight: 900; font-size: 2rem; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 2px; }
+.table > p { margin: 0 0 18px; color: var(--muted); }
+.region { margin-bottom: 26px; }
+.region-h { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; border-top: 2px solid var(--ink); padding-top: 8px; margin-bottom: 12px; }
+.region-h b { font-family: var(--f-display); font-weight: 800; font-size: 1.2rem; text-transform: uppercase; letter-spacing: .05em; }
+.region-h span { font-family: var(--f-mono); font-size: .7rem; color: var(--muted); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+.tile { display: grid; grid-template-rows: auto 1fr; text-align: left; background: var(--leaf); border: 1px solid var(--line); border-radius: 4px; padding: 0; cursor: pointer; overflow: hidden; }
+.tile:hover { border-color: var(--red); }
+.tile.cur { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+.tile .th { aspect-ratio: 16 / 9; overflow: hidden; }
+.tile .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile .th .plate { aspect-ratio: auto; height: 100%; border-radius: 0; padding: 10px; }
+.tile .th .plate span { font-size: 1.2rem; }
+.tile .tb { padding: 10px 12px 12px; display: grid; gap: 2px; align-content: start; }
+.tile .tn { font-family: var(--f-display); font-weight: 800; font-size: 1.12rem; text-transform: uppercase; line-height: 1; letter-spacing: .02em; }
+.tile .te { font-size: .86rem; color: var(--ink-2); font-style: italic; }
+.tile .tw { font-family: var(--f-mono); font-size: .66rem; letter-spacing: .04em; color: var(--muted); margin-top: 6px; }
+.tile .tw b { color: var(--red); font-weight: 500; }
+
+footer { padding-block: 24px 40px; color: var(--muted); font-size: .86rem; }
+footer p { max-width: 74ch; margin: 0 0 6px; }
+.draft { font-family: var(--f-mono); font-size: .7rem; letter-spacing: .05em; }
+
+@media (max-width: 880px) {
+  .leaf { grid-template-columns: minmax(0, 1fr); }
+  .stub { border-right: 0; border-bottom: 2px dashed var(--line); display: grid; grid-template-columns: auto 1fr; column-gap: 18px; align-items: end; }
+  .stub .daynum { grid-row: 1 / span 3; grid-column: 1; font-size: 6.4rem; margin: 0; }
+  .stub .heb, .stub .occ { grid-column: 1 / -1; }
+  .dish-head { grid-template-columns: minmax(0, 1fr); }
+  .dish-head figure, .dish-head .plate { order: -1; }
+  .recipe { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 440px) { .nbtn { padding: 6px 10px; font-size: .68rem; letter-spacing: .04em; } .daynum { font-size: 5.6rem !important; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+
+<header class="top wrap">
+  <div class="top-row">
+    <span class="eyebrow" id="t-eyebrow">Sephardi Spaces · Food</span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" data-lang="lad" aria-pressed="false">LAD</button>
+    </div>
+  </div>
+  <h1>La Meza <em>de Oy</em></h1>
+  <p class="lede" id="t-lede">One Sephardi dish for every day of the year, chosen by the Hebrew calendar: bimuelos at Hanukkah, sutlach at Shavuot, dafina or haminados on Shabbat. Turn the page to see what is on the table tomorrow.</p>
+</header>
+
+<main class="wrap">
+  <div class="nav">
+    <div class="nav-btns">
+      <button type="button" class="nbtn" id="prev">◂ <span id="t-prev">Yesterday</span></button>
+      <button type="button" class="nbtn" id="today"><span id="t-today">Today</span></button>
+      <button type="button" class="nbtn" id="next"><span id="t-next">Tomorrow</span> ▸</button>
+    </div>
+    <span class="why" id="why" aria-live="polite"></span>
+  </div>
+  <div class="pad"><article class="leaf" id="leaf" aria-live="polite"></article></div>
+
+  <section class="table" aria-labelledby="t-table">
+    <h2 id="t-table">The whole table</h2>
+    <p id="t-table-lede">Every dish in the almanac, with the next day it comes to the table. Choose one to turn to that day.</p>
+    <div id="regions"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p id="t-foot">These are home versions. Every family cooks these dishes a little differently, and the Ladino names change from city to city. Photos come from Wikimedia Commons and are credited under each one. Where Commons has no photo of the Sephardi dish itself, the caption names the close relative shown.</p>
+  <p>Further reading: <a href="https://jewishstudies.washington.edu/converso-cookbook/almodrote-story-behind-recipe" target="_blank" rel="noopener">The Converso Cookbook, University of Washington ↗</a></p>
+</footer>
+
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const DAY = 86400000;
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const LAD_WD = ["Alhad", "Lunes", "Martes", "Miérkoles", "Djueves", "Viernes", "Shabat"];
+const LAD_MO = ["Enero", "Febrero", "Marso", "Avril", "Mayo", "Junio", "Julio", "Agosto", "Septembre", "Oktobre", "Noviembre", "Desiembre"];
+
+const T = {
+  en: { eyebrow: "Sephardi Spaces · Food", lede: "One Sephardi dish for every day of the year, chosen by the Hebrew calendar: bimuelos at Hanukkah, sutlach at Shavuot, dafina or haminados on Shabbat. Turn the page to see what is on the table tomorrow.",
+    prev: "Yesterday", today: "Today", next: "Tomorrow", kicker: "Today's dish", kickerOther: "Dish of the day",
+    ingredients: "Ingredients", steps: "Method", hear: "Hear its song on Ondas de Sefarad", atlas: "In the Atlas",
+    table: "The whole table", tableLede: "Every dish in the almanac, with the next day it comes to the table. Choose one to turn to that day.",
+    nextOn: "Next", onToday: "On the table today", photo: "Photo",
+    foot: "These are home versions. Every family cooks these dishes a little differently, and the Ladino names change from city to city. Photos come from Wikimedia Commons and are credited under each one. Where Commons has no photo of the Sephardi dish itself, the caption names the close relative shown.",
+    draft: "Prototype for Sephardi Spaces. Not yet published on sepharad.miami.edu.", contentNote: "",
+    why: { weekday: "A weekday dish, in turn with the others", friday: "Friday: cooked ahead for Shabbat", shabat: "Shabbat: kept warm since Friday", holiday: "Chosen for the holiday" },
+    occ: { rosh: "Rosh Hashanah", kippur: "End of Yom Kippur", sukkot: "Sukkot", hanukkah: "Hanukkah · day ", tubishvat: "Tu BiShvat · Las Frutas", purim: "Purim", erevpesach: "Seder night", pesach: "Pesach", mimouna: "Mimouna", shavuot: "Shavuot", tishabeav: "Tisha B'Av", friday: "", shabat: "Shabbat" },
+    tags: { weekday: "Weekdays", friday: "Fridays", shabat: "Shabbat" } },
+  es: { eyebrow: "Sephardi Spaces · Comida", lede: "Un plato sefardí para cada día del año, elegido según el calendario hebreo: bimuelos en Janucá, sutlach en Shavuot, dafina o haminados en Shabat. Pasa la hoja para ver qué hay en la mesa mañana.",
+    prev: "Ayer", today: "Hoy", next: "Mañana", kicker: "El plato de hoy", kickerOther: "Plato del día",
+    ingredients: "Ingredientes", steps: "Preparación", hear: "Escucha su canción en Ondas de Sefarad", atlas: "En el Atlas",
+    table: "La mesa entera", tableLede: "Todos los platos del almanaque, con el próximo día en que llegan a la mesa. Elige uno para ir a ese día.",
+    nextOn: "Próximo", onToday: "En la mesa hoy", photo: "Foto",
+    foot: "Son versiones caseras: cada familia los cocina a su manera y los nombres en ladino cambian de una ciudad a otra. Las fotos son de Wikimedia Commons y llevan su crédito. Cuando no hay foto del plato sefardí, el pie indica el pariente cercano que se muestra.",
+    draft: "Prototipo para Sephardi Spaces. Aún no publicado en sepharad.miami.edu.", contentNote: "Las recetas están por ahora en inglés.",
+    why: { weekday: "Plato de entre semana, por turno", friday: "Viernes: se cocina antes de Shabat", shabat: "Shabat: caliente desde el viernes", holiday: "Elegido por la fiesta" },
+    occ: { rosh: "Rosh Hashaná", kippur: "Fin de Yom Kipur", sukkot: "Sucot", hanukkah: "Janucá · día ", tubishvat: "Tu Bishvat · Las Frutas", purim: "Purim", erevpesach: "Noche del Séder", pesach: "Pésaj", mimouna: "Mimuna", shavuot: "Shavuot", tishabeav: "Tishá be-Av", friday: "", shabat: "Shabat" },
+    tags: { weekday: "Entre semana", friday: "Viernes", shabat: "Shabat" } },
+  lad: { eyebrow: "Sephardi Spaces · Komida", lede: "Una komida sefaradi para kada dia del anyo, eskojida segun el kalendario ebreo: bimuelos en Hanuka, sutlach en Shavuot, dafina o haminados en Shabat. Bolta la oja para ver lo ke ay en la meza amanyana.",
+    prev: "Ayer", today: "Oy", next: "Amanyana", kicker: "La komida de oy", kickerOther: "Komida del dia",
+    ingredients: "Ingredientes", steps: "Komo se aze", hear: "Oye su kantika en Ondas de Sefarad", atlas: "En el Atlas",
+    table: "La meza entera", tableLede: "Todas las komidas del almanak, kon el dia ke vienen a la meza. Eskoje una para ir a ese dia.",
+    nextOn: "La proksima", onToday: "En la meza oy", photo: "Foto",
+    foot: "Estas son versiones de kaza: kada famiya las giza a su manera i los nombres en ladino trokan de sivdad en sivdad. Las fotos son de Wikimedia Commons, kon su kredito.",
+    draft: "Prototipo para Sephardi Spaces. Ainda no publikado en sepharad.miami.edu. Teksto en ladino por revizar.", contentNote: "Las notas estan por agora en inglez.",
+    why: { weekday: "Komida de dia de semana, por turno", friday: "Viernes: se giza antes de Shabat", shabat: "Shabat: kayente dezde el viernes", holiday: "Eskojida para la fiesta" },
+    occ: { rosh: "Rosh Ashana", kippur: "Kavo de Kipur", sukkot: "Sukot", hanukkah: "Hanuka · dia ", tubishvat: "Las Frutas", purim: "Purim", erevpesach: "Noche del Seder", pesach: "Pesah", mimouna: "Mimuna", shavuot: "Shavuot", tishabeav: "Tisha beAv", friday: "", shabat: "Shabat" },
+    tags: { weekday: "Dias de semana", friday: "Viernes", shabat: "Shabat" } }
+};
+let lang = "en";
+try { const s = localStorage.getItem("meza-lang"); if (s && T[s]) lang = s; } catch (e) {}
+const qLang = new URLSearchParams(location.search).get("lang"); if (qLang && T[qLang]) lang = qLang;
+const EMBED = window.parent !== window;
+const SITE = {
+  music: { en: "https://sepharad.miami.edu/music/", es: "https://sepharad.miami.edu/es/musica/", lad: "https://sepharad.miami.edu/lad/muzika/" },
+  food: { en: "https://sepharad.miami.edu/food/", es: "https://sepharad.miami.edu/es/comida/", lad: "https://sepharad.miami.edu/lad/komida/" },
+  atlas: { en: "https://sepharad.miami.edu/atlas/", es: "https://sepharad.miami.edu/es/atlas-sefardi/", lad: "https://sepharad.miami.edu/lad/atlas-sefaradi/" }
+};
+const siteUrl = k => SITE[k][lang] || SITE[k].en;
+/* When shown inside a Sephardi Spaces page, tell that page our height, our current #link, and where to scroll. */
+function tellParent(msg) { if (EMBED) try { parent.postMessage(Object.assign({ ss: "food" }, msg), "*"); } catch (e) {} }
+if (EMBED && window.ResizeObserver) new ResizeObserver(() => tellParent({ h: Math.ceil(document.body.getBoundingClientRect().height) })).observe(document.body);
+
+const t = k => (T[lang][k] !== undefined ? T[lang][k] : T.en[k]);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* ---------- dates (whole days, counted in UTC so they never drift) ---------- */
+const now = new Date();
+const TODAY = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / DAY);
+const dateOf = dn => new Date(dn * DAY + 12 * 3600000);
+const iso = dn => dateOf(dn).toISOString().slice(0, 10);
+const fromIso = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s); return m ? Math.floor(Date.UTC(+m[1], +m[2] - 1, +m[3]) / DAY) : null; };
+
+const HE_MONTH = { tishri: "תשרי", heshvan: "חשוון", kislev: "כסלו", tevet: "טבת", shevat: "שבט", adar: "אדר", "adar i": "אדר א׳", "adar ii": "אדר ב׳",
+  nisan: "ניסן", iyar: "אייר", sivan: "סיוון", tamuz: "תמוז", av: "אב", elul: "אלול" };
+function gematria(n) {   // Hebrew-letter numerals, as printed in calendars: 27 → כ״ז, 787 → תשפ״ז
+  const H = ["", "ק", "ר", "ש", "ת", "תק", "תר", "תש", "תת", "תתק"], T10 = ["", "י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ"], O = ["", "א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט"];
+  let s = H[Math.floor(n / 100)] || "", r = n % 100;
+  if (r === 15) s += "טו"; else if (r === 16) s += "טז"; else s += T10[Math.floor(r / 10)] + O[r % 10];
+  return s.length > 1 ? s.slice(0, -1) + "״" + s.slice(-1) : s + "׳";
+}
+let hebFmt = null;
+try { hebFmt = new Intl.DateTimeFormat("en-u-ca-hebrew", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+const hebCache = new Map();
+function heb(dn) {
+  if (hebCache.has(dn)) return hebCache.get(dn);
+  let r = { m: "", d: 0, text: "", he: "" };
+  if (hebFmt) {
+    const parts = hebFmt.formatToParts(dateOf(dn));
+    const get = ty => (parts.find(p => p.type === ty) || {}).value || "";
+    let m = get("month").toLowerCase().replace("cheshvan", "heshvan").replace("tishrei", "tishri").replace("tammuz", "tamuz");
+    const d = parseInt(get("day"), 10), y = parseInt(get("year"), 10);
+    r = { m, d, text: hebFmt.format(dateOf(dn)), he: HE_MONTH[m] ? `${gematria(d)} ב${HE_MONTH[m]} ${gematria(y % 1000)}` : "" };
+  }
+  hebCache.set(dn, r); return r;
+}
+
+/* ---------- the almanac's rule for choosing a dish ---------- */
+const ROT = {
+  weekday: ["almodrote", "fijones", "fritada", "keftikas", "yaprakes", "borekas", "sutlach", "agristada", "pandespanya", "lentejas", "bimbriyo"],
+  friday: ["borekas", "peshkadofrito", "agristada"],
+  shabat: ["haminados", "dafina"]
+};
+function hanukkahNight(dn) {
+  for (let k = 0; k < 9; k++) { const h = heb(dn - k); if (h.m === "kislev" && h.d === 25) return k + 1; }
+  return 0;
+}
+function choose(dn) {
+  const h = heb(dn), wd = dateOf(dn).getUTCDay(), week = Math.floor((dn + 4) / 7);
+  const hol = (occ, dish, extra) => ({ kind: "holiday", occ, dish, extra: extra || "" });
+  const m = h.m, d = h.d;
+  if ((m === "elul" && d >= 27) || (m === "tishri" && d <= 2)) return hol("rosh", d % 2 ? "rodanchas" : "keftikas");
+  if (m === "tishri" && d === 10) return hol("kippur", "pepitada");
+  if (m === "tishri" && d >= 15 && d <= 22) return hol("sukkot", d % 2 ? "yaprakes" : "rodanchas");
+  const hn = hanukkahNight(dn); if (hn >= 1 && hn <= 8) return hol("hanukkah", "bimuelos", String(hn));
+  if (m === "shevat" && d === 15) return hol("tubishvat", "bimbriyo");
+  if ((m === "adar" || m === "adar ii") && (d === 14 || d === 15)) return hol("purim", "fazuelos");
+  if (m === "nisan" && d === 14) return hol("erevpesach", "haroset");
+  if (m === "nisan" && d >= 15 && d <= 21) return hol("pesach", ["mina", "pandespanya", "haroset"][d % 3]);
+  if (m === "nisan" && d === 22) return hol("mimouna", "mufleta");
+  if (m === "sivan" && d >= 5 && d <= 7) return hol("shavuot", "sutlach");
+  if (m === "av" && (d === 8 || d === 9)) return hol("tishabeav", "lentejas");
+  if (wd === 6) return { kind: "shabat", occ: "shabat", dish: ROT.shabat[week % ROT.shabat.length] };
+  if (wd === 5) return { kind: "friday", occ: "friday", dish: ROT.friday[week % ROT.friday.length] };
+  return { kind: "weekday", occ: "", dish: ROT.weekday[((dn % ROT.weekday.length) + ROT.weekday.length) % ROT.weekday.length] };
+}
+
+/* ---------- data ---------- */
+let D, BY = {}, REG = {}, cur = TODAY, schedule = [];
+function buildSchedule() {
+  schedule = [];
+  for (let k = 0; k < 760; k++) schedule.push(choose(TODAY + k));
+}
+function nextDate(id) { const k = schedule.findIndex(c => c.dish === id); return k < 0 ? null : TODAY + k; }
+function tagsFor(id) {
+  const s = new Set();
+  schedule.forEach(c => { if (c.dish === id) s.add(c.kind === "holiday" ? c.occ : c.kind); });
+  return [...s];
+}
+
+/* ---------- rendering ---------- */
+function fmtMonth(dn) {
+  const dt = dateOf(dn);
+  if (lang === "lad") return LAD_MO[dt.getUTCMonth()] + " " + dt.getUTCFullYear();
+  return dt.toLocaleDateString(lang === "es" ? "es" : "en", { month: "long", year: "numeric", timeZone: "UTC" });
+}
+function fmtShort(dn) {
+  const dt = dateOf(dn);
+  if (lang === "lad") return LAD_WD[dt.getUTCDay()] + " " + dt.getUTCDate() + " " + LAD_MO[dt.getUTCMonth()];
+  return dt.toLocaleDateString(lang === "es" ? "es" : "en", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
+}
+function picture(d, big) {
+  if (d.photo) return `<figure><img src="${esc(d.photo.file)}" alt="${esc(d.photo.caption)}" loading="${big ? "eager" : "lazy"}">${big ? `<figcaption>${esc(d.photo.caption)}. ${t("photo")}: ${esc(d.photo.credit)}, ${esc(d.photo.license)}, <a href="${esc(d.photo.source)}" target="_blank" rel="noopener">Wikimedia Commons ↗</a></figcaption>` : ""}</figure>`;
+  return `<div class="plate" role="img" aria-label="${esc(d.name)}"><span>${esc(d.name)}</span></div>`;
+}
+function occLabel(c) {
+  const base = T[lang].occ[c.occ] ?? "";
+  return c.occ === "hanukkah" ? base + c.extra : base;
+}
+function renderLeaf() {
+  const c = choose(cur), d = BY[c.dish], h = heb(cur), dt = dateOf(cur), wd = dt.getUTCDay();
+  const red = wd === 6 || c.kind === "holiday";
+  const sub = lang === "lad" ? "" : dt.toLocaleDateString(lang === "es" ? "es" : "en", { weekday: "long", timeZone: "UTC" });
+  let html = `<div class="stub">
+      <div class="wd${red ? " red" : ""}">${LAD_WD[wd]}</div>
+      ${sub ? `<div class="wd-sub">${esc(sub)}</div>` : ""}
+      <div class="daynum">${dt.getUTCDate()}</div>
+      <div class="month">${esc(fmtMonth(cur))}</div>
+      <div class="heb">${h.he ? `<div class="heb-he" lang="he" dir="rtl">${esc(h.he)}</div>` : ""}<div class="heb-en">${esc(h.text)}</div></div>
+      <div class="occ">${esc(occLabel(c))}</div>
+    </div>`;
+  html += `<div class="dish"><div class="dish-head"><div>
+      <p class="kicker">${cur === TODAY ? t("kicker") : t("kickerOther")}</p>
+      <h2 class="dname">${esc(d.name)}</h2>
+      <p class="den">${esc(d.en)}</p>
+      <ul class="places" aria-label="${t("atlas")}">${d.places.map(([n, id]) => `<li><a href="${siteUrl("atlas")}#place-${id}" target="_top">${esc(n)} →</a></li>`).join("")}</ul>
+      <p class="story">${esc(d.story)}</p>
+    </div>${picture(d, true)}</div>
+    <div class="recipe">
+      <div><h3>${t("ingredients")} <small>${esc(d.serves)}</small></h3><ul class="ing">${d.ingredients.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div><h3>${t("steps")}</h3><ol class="steps">${d.steps.map(x => `<li><span>${esc(x)}</span></li>`).join("")}</ol></div>
+    </div>
+    <div class="links">${d.music ? `<a class="chip" href="${siteUrl("music")}#${esc(d.music)}" target="_top">♪ ${t("hear")} →</a>` : ""}</div>
+    ${t("contentNote") ? `<p class="note-en">${esc(t("contentNote"))}</p>` : ""}
+  </div>`;
+  $("leaf").innerHTML = html;
+  $("why").textContent = T[lang].why[c.kind] + " · " + fmtShort(cur);
+  $("today").setAttribute("aria-current", cur === TODAY ? "date" : "false");
+  document.querySelectorAll(".tile").forEach(el => el.classList.toggle("cur", el.dataset.id === c.dish));
+}
+function renderTable() {
+  const todayDish = schedule[0].dish;
+  $("regions").innerHTML = D.regions.map(r => {
+    const ds = D.dishes.filter(d => d.region === r.id);
+    return `<section class="region"><div class="region-h"><b>${esc(r.name)}</b><span>${esc(r.blurb)}</span></div><div class="tiles">` +
+      ds.map(d => {
+        const nd = nextDate(d.id), tags = tagsFor(d.id).map(k => (T[lang].tags[k] || T[lang].occ[k] || "").replace(/ · .*$/, "")).filter(Boolean);
+        const when = d.id === todayDish ? `<b>${t("onToday")}</b>` : (nd !== null ? `${t("nextOn")}: ${esc(fmtShort(nd))}` : "");
+        return `<button type="button" class="tile" data-id="${d.id}"><div class="th">${picture(d, false)}</div><div class="tb">
+          <span class="tn">${esc(d.name)}</span><span class="te">${esc(d.en)}</span>
+          <span class="tw">${esc(tags.join(" · "))}${tags.length && when ? "<br>" : ""}${when}</span></div></button>`;
+      }).join("") + `</div></section>`;
+  }).join("");
+}
+
+/* ---------- turning the leaf ---------- */
+function go(dn, dir) {
+  if (dn === cur) return;
+  const leaf = $("leaf");
+  if (!reduced && leaf.animate) {
+    const ghost = leaf.cloneNode(true); ghost.removeAttribute("id"); ghost.setAttribute("aria-hidden", "true");
+    Object.assign(ghost.style, { position: "absolute", inset: "0", zIndex: 2, transformOrigin: "50% 0", pointerEvents: "none" });
+    if (dir > 0) {   // tear the old leaf away
+      leaf.parentNode.appendChild(ghost);
+      cur = dn; renderLeaf();
+      ghost.animate([{ transform: "none", opacity: 1 }, { transform: "translateY(-30px) rotate(-4deg) rotateX(35deg)", opacity: 0 }], { duration: 420, easing: "cubic-bezier(.4,.0,.6,1)" }).onfinish = () => ghost.remove();
+    } else {         // the previous leaf drops back on top
+      cur = dn; renderLeaf();
+      leaf.animate([{ transform: "translateY(-26px) rotate(-3deg)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 360, easing: "cubic-bezier(.2,.7,.3,1)" });
+    }
+  } else { cur = dn; renderLeaf(); }
+  try { history.replaceState(null, "", dn === TODAY ? location.pathname + location.search : "#" + iso(dn)); } catch (e) {}
+  tellParent({ hash: dn === TODAY ? "" : iso(dn) });
+}
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  const map = { "t-eyebrow": "eyebrow", "t-lede": "lede", "t-prev": "prev", "t-today": "today", "t-next": "next", "t-table": "table", "t-table-lede": "tableLede", "t-foot": "foot" };
+  for (const id in map) $(id).textContent = t(map[id]);
+  renderTable(); renderLeaf();
+}
+
+function startFromHash() {
+  const hs = location.hash.slice(1);
+  const asDate = fromIso(hs);
+  if (asDate !== null) return asDate;
+  if (BY[hs]) { const nd = nextDate(hs); if (nd !== null) return nd; }
+  return TODAY;
+}
+
+fetch("dishes.json").then(r => r.json()).then(data => {
+  D = data; D.dishes.forEach(d => BY[d.id] = d);
+  buildSchedule();
+  cur = startFromHash();
+  $("prev").onclick = () => go(cur - 1, -1);
+  $("next").onclick = () => go(cur + 1, 1);
+  $("today").onclick = () => go(TODAY, cur > TODAY ? -1 : 1);
+  $("regions").addEventListener("click", e => {
+    const b = e.target.closest(".tile"); if (!b) return;
+    const nd = nextDate(b.dataset.id); if (nd === null) return;
+    go(nd, nd >= cur ? 1 : -1);
+    if (EMBED) tellParent({ scroll: Math.round($("leaf").getBoundingClientRect().top + window.scrollY - 70) });
+    else $("leaf").scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+  });
+  document.addEventListener("keydown", e => {
+    if (e.target.closest("input, textarea")) return;
+    if (e.key === "ArrowRight") go(cur + 1, 1);
+    else if (e.key === "ArrowLeft") go(cur - 1, -1);
+  });
+  document.querySelectorAll(".langs button").forEach(b => b.onclick = () => {
+    lang = b.dataset.lang; try { localStorage.setItem("meza-lang", lang); } catch (e) {} applyLang();
+  });
+  window.addEventListener("hashchange", () => { const dn = startFromHash(); if (dn !== cur) go(dn, dn > cur ? 1 : -1); });
+  applyLang();
+}).catch(() => { $("leaf").textContent = "The dishes could not be loaded. Reload the page to try again."; });
+})();
+</script>
+</html>
