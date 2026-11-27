@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Meza de Oy · today's dish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap">
+<style>
+/* The homepage card for La Meza de Oy: today's date and the dish the almanac serves today. */
+:root {
+  --card: #ffffff; --line: #e1e5ec; --ink: #3a3c51; --muted: #6a7780; --accent: #6ec1e4; --accent-ink: #1f6e8f;
+  --f-display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --f-body: "Source Serif 4", Georgia, serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: transparent; color: var(--ink); font-family: var(--f-body); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: center; min-height: 172px; }
+.pic { width: 112px; height: 112px; border-radius: 8px; overflow: hidden; background: var(--ink); color: #fff; display: flex; align-items: flex-end; padding: 8px; }
+.pic img { width: 112px; height: 112px; object-fit: cover; margin: -8px; display: block; }
+.pic span { font-family: var(--f-display); font-weight: 900; font-size: 1rem; line-height: .95; text-transform: uppercase; }
+.txt { min-width: 0; display: grid; gap: 3px; }
+.when { font-family: var(--f-mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.when b { color: var(--accent-ink); font-weight: 500; }
+.name { font-family: var(--f-display); font-weight: 900; font-size: 1.7rem; line-height: .95; text-transform: uppercase; margin: 2px 0 0; }
+.sub { font-style: italic; color: var(--muted); font-size: .95rem; }
+.occ { justify-self: start; background: var(--accent); color: #fff; font-family: var(--f-mono); font-size: .64rem; letter-spacing: .08em; text-transform: uppercase; padding: 2px 7px; border-radius: 2px; margin-top: 2px; }
+.occ:empty { display: none; }
+.go { margin-top: 6px; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); text-decoration: none; }
+.go:hover { text-decoration: underline; }
+@media (max-width: 380px) { .card { grid-template-columns: 84px minmax(0, 1fr); } .pic, .pic img { width: 84px; height: 84px; } .name { font-size: 1.4rem; } }
+</style>
+
+<a class="card" id="card" href="https://sepharad.miami.edu/food/" target="_blank" rel="noopener" style="text-decoration:none">
+  <div class="pic" id="pic"></div>
+  <div class="txt">
+    <div class="when" id="when"></div>
+    <div class="name" id="name"></div>
+    <div class="sub" id="sub"></div>
+    <div class="occ" id="occ"></div>
+    <span class="go" id="go"></span>
+  </div>
+</a>
+
+<script src="almanac.js"></script>
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const q = new URLSearchParams(location.search);
+const lang = ["en", "es", "lad"].includes(q.get("lang")) ? q.get("lang") : "en";
+const FOOD = { en: "https://sepharad.miami.edu/food/", es: "https://sepharad.miami.edu/es/comida/", lad: "https://sepharad.miami.edu/lad/komida/" }[lang];
+const UI = {
+  en: { today: "Today on the table", go: "Get the recipe →", occ: { rosh: "Rosh Hashanah", kippur: "End of Yom Kippur", sukkot: "Sukkot", hanukkah: "Hanukkah", tubishvat: "Tu BiShvat", purim: "Purim", erevpesach: "Seder night", pesach: "Pesach", mimouna: "Mimouna", shavuot: "Shavuot", tishabeav: "Tisha B'Av", shabat: "Shabbat" } },
+  es: { today: "Hoy en la mesa", go: "Ver la receta →", occ: { rosh: "Rosh Hashaná", kippur: "Fin de Yom Kipur", sukkot: "Sucot", hanukkah: "Janucá", tubishvat: "Tu Bishvat", purim: "Purim", erevpesach: "Noche del Séder", pesach: "Pésaj", mimouna: "Mimuna", shavuot: "Shavuot", tishabeav: "Tishá be-Av", shabat: "Shabat" } },
+  lad: { today: "Oy en la meza", go: "Ver la recheta →", occ: { rosh: "Rosh Ashana", kippur: "Kavo de Kipur", sukkot: "Sukot", hanukkah: "Hanuka", tubishvat: "Las Frutas", purim: "Purim", erevpesach: "Noche del Seder", pesach: "Pesah", mimouna: "Mimuna", shavuot: "Shavuot", tishabeav: "Tisha beAv", shabat: "Shabat" } }
+}[lang];
+const LAD_WD = ["Alhad", "Lunes", "Martes", "Miérkoles", "Djueves", "Viernes", "Shabat"];
+const L = (o, k) => (o ? (o[k + "_" + lang] ?? o[k] ?? "") : "");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const tell = () => { if (parent !== window) try { parent.postMessage({ ss: "today", h: Math.ceil($("card").getBoundingClientRect().height) + 2 }, "*"); } catch (e) {} };
+if (window.ResizeObserver) new ResizeObserver(tell).observe($("card"));
+
+fetch("dishes.json").then(r => r.json()).then(data => {
+  const c = choose(TODAY), d = data.dishes.find(x => x.id === c.dish), dt = dateOf(TODAY);
+  $("card").href = FOOD;
+  $("when").innerHTML = `${esc(UI.today)} · <b>${LAD_WD[dt.getUTCDay()]} ${dt.getUTCDate()}</b>`;
+  $("name").textContent = d.name;
+  $("sub").textContent = L(d, "en");
+  $("occ").textContent = c.kind === "holiday" || c.kind === "shabat" ? (UI.occ[c.occ] || "") : "";
+  $("go").textContent = UI.go;
+  $("pic").innerHTML = d.photo ? `<img src="${esc(d.photo.file)}" alt="${esc(L(d.photo, "caption"))}">` : `<span>${esc(d.name)}</span>`;
+  $("card").setAttribute("aria-label", `${UI.today}: ${d.name}. ${UI.go}`);
+  tell();
+});
+})();
+</script>
+</html>
