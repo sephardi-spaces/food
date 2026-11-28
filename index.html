@@ -243,6 +243,8 @@ let lang = "en";
 try { const s = localStorage.getItem("meza-lang"); if (s && T[s]) lang = s; } catch (e) {}
 const qLang = new URLSearchParams(location.search).get("lang"); if (qLang && T[qLang]) lang = qLang;
 const EMBED = window.parent !== window;
+/* Inside the site, the language is chosen with the switch in the site's own header menu. */
+if (EMBED) { const sw = document.querySelector(".langs"); if (sw) sw.hidden = true; }
 const SITE = {
   music: { en: "https://sepharad.miami.edu/music/", es: "https://sepharad.miami.edu/es/musica/", lad: "https://sepharad.miami.edu/lad/muzika/" },
   food: { en: "https://sepharad.miami.edu/food/", es: "https://sepharad.miami.edu/es/comida/", lad: "https://sepharad.miami.edu/lad/komida/" },
